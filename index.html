@@ -2,24 +2,25 @@
 <html lang="es-CL">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CaveDevz — Automatización de procesos con IA para empresas en Chile</title>
-<meta name="description" content="Construimos herramientas de automatización con inteligencia artificial para empresas en Chile y el mundo. Conectamos sistemas, eliminamos tareas manuales y ahorramos tiempo y dinero.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>CaveDevz — Herramientas, paneles y automatización a medida para empresas en Chile</title>
+<meta name="description" content="Convierto lo que tu equipo hace a mano en herramientas simples: paneles de visibilidad, alertas automáticas, sistemas de gestión y tiendas online a medida para equipos de operaciones y pymes en Chile.">
 <link rel="canonical" href="https://cavedevz.com/">
+<meta name="theme-color" content="#0b0c10">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CL">
 <meta property="og:site_name" content="CaveDevz">
 <meta property="og:url" content="https://cavedevz.com/">
-<meta property="og:title" content="CaveDevz — Automatización de procesos con IA para empresas en Chile">
-<meta property="og:description" content="Construimos herramientas de automatización con inteligencia artificial para empresas en Chile y el mundo. Conectamos sistemas, eliminamos tareas manuales y ahorramos tiempo y dinero.">
+<meta property="og:title" content="CaveDevz — Herramientas a medida para empresas">
+<meta property="og:description" content="Paneles, alertas y sistemas a medida para equipos de operaciones y pymes en Chile. Diagnóstico gratis y precio cerrado.">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="CaveDevz — Automatización de procesos con IA para empresas en Chile">
-<meta name="twitter:description" content="Construimos herramientas de automatización con inteligencia artificial para empresas en Chile y el mundo.">
+<meta name="twitter:title" content="CaveDevz — Herramientas a medida para empresas">
+<meta name="twitter:description" content="Paneles, alertas y sistemas a medida para equipos de operaciones y pymes en Chile.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Black+Ops+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -27,364 +28,420 @@
   "name": "CaveDevz",
   "url": "https://cavedevz.com/",
   "image": "https://cavedevz.com/assets/favicon.svg",
-  "description": "Construimos herramientas de automatización con inteligencia artificial para empresas en Chile y el mundo: automatización de procesos, integraciones de sistemas, interoperabilidad y plataformas a medida.",
+  "description": "Herramientas, paneles de visibilidad, alertas automáticas y sistemas de gestión a medida para equipos de operaciones y pymes en Chile.",
   "areaServed": { "@type": "Country", "name": "Chile" },
   "address": { "@type": "PostalAddress", "addressCountry": "CL" },
   "telephone": "+56992259960",
   "email": "tmontes30@gmail.com",
-  "founder": { "@type": "Person", "name": "Tomás Montes" },
+  "founder": { "@type": "Person", "name": "Tomás Montes", "jobTitle": "Ingeniero Civil Industrial" },
   "sameAs": ["https://www.linkedin.com/in/tomas-montesa/"],
   "makesOffer": [
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Automatización de procesos con IA" } },
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Integraciones de sistemas" } },
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Interoperabilidad de plataformas" } },
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Plataformas a medida" } }
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Paneles de visibilidad y herramientas internas para equipos de operaciones" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Alertas y automatización de procesos" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tienda online con sistema de gestión de stock y ventas para pymes" } },
+    { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "Rendify", "applicationCategory": "BusinessApplication", "description": "Rendición de gastos con flujos de aprobación por niveles." } }
   ]
 }
 </script>
 </head>
 <body>
-
-<div class="bg-grid" aria-hidden="true"></div>
-<div class="glow-field" aria-hidden="true">
-  <span class="glow-orb glow-orb-1"></span>
-  <span class="glow-orb glow-orb-2"></span>
-  <span class="glow-orb glow-orb-3"></span>
-</div>
-<canvas id="particleCanvas" class="particle-canvas" aria-hidden="true"></canvas>
-<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
-<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
-<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
-<div class="toast" id="quoteToast" hidden>¡Gracias! Tu mensaje fue enviado — te contestamos pronto.</div>
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="sent-toast" id="sentToast" role="status" hidden>¡Gracias! Recibí tu mensaje y te respondo en menos de 24 horas.</div>
 
 <header class="nav" id="nav">
-  <a href="#top" class="logo">
-    <svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true">
-      <path d="M22 20 L12 32 L22 44" stroke="url(#navGrad)" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M42 20 L52 32 L42 44" stroke="url(#navGrad)" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M36 16 L28 48" stroke="url(#navGrad)" stroke-width="5" fill="none" stroke-linecap="round"/>
-      <defs>
-        <linearGradient id="navGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#7c5cff"/>
-          <stop offset="100%" stop-color="#22d3ee"/>
-        </linearGradient>
-      </defs>
-    </svg>
-    <span>Cave<em>Devz</em></span>
-  </a>
-  <nav class="nav-links">
-    <a href="#top">Inicio</a>
-    <a href="proyectos.html">Proyectos</a>
-    <a href="soluciones-empresas.html">Soluciones para Empresas</a>
-    <a href="planes.html">Planes</a>
-    <a href="about.html">About</a>
-    <a href="contacto.html">Contacto</a>
-  </nav>
-  <a href="https://wa.me/56992259960" target="_blank" rel="noopener" class="btn btn-ghost nav-cta">
-    <svg viewBox="0 0 448 512" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7 .9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
-    Hablemos
-  </a>
-  <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
-    <span></span><span></span><span></span>
-  </button>
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="CaveDevz, inicio">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <defs><linearGradient id="navGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#7c5cff"/><stop offset="100%" stop-color="#22d3ee"/></linearGradient></defs>
+        <path d="M22 20 L12 32 L22 44" stroke="url(#navGrad)" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M42 20 L52 32 L42 44" stroke="url(#navGrad)" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M36 16 L28 48" stroke="url(#navGrad)" stroke-width="5" fill="none" stroke-linecap="round"/>
+      </svg>
+      <span>Cave<em>Devz</em></span>
+    </a>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="#soluciones">Soluciones</a>
+      <a href="#casos">Casos</a>
+      <a href="#rendify">Rendify</a>
+      <a href="#proceso">Cómo trabajo</a>
+      <a href="#sobre-mi">Sobre mí</a>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="#contacto"><span class="long">Agenda un diagnóstico</span><span class="short">Diagnóstico</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
 </header>
 
-<main>
+<main id="main">
+  <!-- HERO -->
   <section class="hero" id="top">
-    <h1 class="hero-title">
-      Automatización con <span class="shine-text">IA</span> para <span class="grad-text">tu empresa</span>.
-    </h1>
-    <p class="hero-sub">
-      Somos un equipo de desarrolladores full-stack especializado en automatización de procesos con inteligencia
-      artificial. Ayudamos a empresas en Chile y el mundo a conectar sus sistemas, eliminar tareas
-      manuales y ahorrar tiempo y dinero con soluciones hechas a medida.
-    </p>
-    <div class="hero-actions">
-      <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
-      <a href="contacto.html" class="btn btn-ghost">Contacto</a>
-    </div>
-  </section>
-
-  <section class="proof-strip" aria-label="Por qué trabajar con CaveDevz">
-    <div class="proof-item">
-      <strong>&lt; 24h</strong>
-      <span>Tiempo de respuesta</span>
-    </div>
-    <div class="proof-item">
-      <strong>$0</strong>
-      <span>Diagnóstico inicial</span>
-    </div>
-    <div class="proof-item">
-      <strong>Fijo</strong>
-      <span>Presupuesto cerrado, sin sorpresas</span>
-    </div>
-    <div class="proof-item">
-      <strong>5</strong>
-      <span>Demos públicas para probar gratis</span>
-    </div>
-  </section>
-
-  <section class="biz-teaser">
-    <div class="biz-teaser-inner">
+    <div class="wrap">
       <div>
-        <p class="section-eyebrow">// para empresas</p>
-        <h2>¿Tu empresa pierde tiempo en tareas manuales o datos dispersos?</h2>
-        <p class="biz-teaser-text">Automatizamos procesos, conectamos sistemas y construimos plataformas a medida — fáciles de usar y pensadas para escalar.</p>
+        <span class="eyebrow">Herramientas a medida para empresas</span>
+        <h1>Convierto lo que tu equipo hace a mano en <em>herramientas simples.</em></h1>
+        <p class="lead">Paneles, alertas y sistemas a medida para equipos de operaciones y pymes en Chile. Tú me cuentas el problema y yo lo convierto en una herramienta fácil de usar.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary btn-lg" href="https://wa.me/56992259960?text=Hola%20Tom%C3%A1s%2C%20quiero%20agendar%20un%20diagn%C3%B3stico%20gratis%20para%20mi%20empresa." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2z"/></svg>
+            Agenda un diagnóstico gratis
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#casos">Ver casos reales</a>
+        </div>
+        <div class="trust">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Diagnóstico gratis</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Precio cerrado antes de empezar</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Respuesta en menos de 24 h</span>
+        </div>
       </div>
-      <a href="soluciones-empresas.html" class="btn btn-primary">Ver soluciones para empresas ↗</a>
-    </div>
-  </section>
 
-  <section class="proyectos" id="planes-teaser">
-    <div class="section-head">
-      <p class="section-eyebrow">// planes</p>
-      <h2>Un plan para cada tipo de automatización</h2>
-      <p class="contact-sub">Diagnóstico sin costo, costo fijo inicial y mantención mensual simple — sin sorpresas en el camino.</p>
-    </div>
-
-    <div class="cards">
-      <article class="card">
-        <div class="card-top">
-          <span class="card-tag">Automatización</span>
+      <div class="mock" aria-hidden="true">
+        <div class="panel">
+          <div class="panel-top"><span class="panel-title">Retiros de hoy</span><span class="live">En vivo</span></div>
+          <div class="kpis">
+            <div class="kpi"><b>112/140</b><small>Retiros completados</small></div>
+            <div class="kpi"><b>9</b><small>Camiones en ruta</small></div>
+            <div class="kpi"><b>4</b><small>Atrasados</small></div>
+          </div>
+          <div class="row"><span>Ruta Norte · 01</span><div class="bar"><i style="width:92%"></i></div><span class="tag ok">A tiempo</span></div>
+          <div class="row"><span>Ruta Oriente · 03</span><div class="bar"><i style="width:74%"></i></div><span class="tag ok">A tiempo</span></div>
+          <div class="row"><span>Ruta Sur · 05</span><div class="bar"><i style="width:48%"></i></div><span class="tag warn">Retiró menos</span></div>
+          <div class="row"><span>Ruta Poniente · 02</span><div class="bar"><i style="width:31%"></i></div><span class="tag bad">Atrasada</span></div>
         </div>
-        <h3>Bots que hacen el trabajo repetitivo</h3>
-        <p>Automatizamos tareas manuales: extracción de datos, reportes, cargas masivas y notificaciones.</p>
-        <div class="card-actions">
-          <a href="planes.html#plan-automatizacion" class="btn btn-primary btn-sm">Ver plan y precio ↗</a>
+        <div class="toast">
+          <div class="toast-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></div>
+          <div><b>10:00 · Reporte de atrasos enviado</b><span>KPIs del día y top 10 en riesgo, directo en Teams.</span></div>
         </div>
-      </article>
-
-      <article class="card">
-        <div class="card-top">
-          <span class="card-tag">Integraciones</span>
-        </div>
-        <h3>Visibilidad de datos entre sistemas</h3>
-        <p>Conectamos tus sistemas (ERPs, CRMs, planillas, bases de datos) para centralizar la información.</p>
-        <div class="card-actions">
-          <a href="planes.html#plan-integraciones" class="btn btn-primary btn-sm">Ver plan y precio ↗</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-top">
-          <span class="card-tag">Interoperabilidad</span>
-        </div>
-        <h3>Sistemas que se hablan entre sí</h3>
-        <p>Sincronizamos plataformas que no fueron pensadas para comunicarse, sin errores ni duplicados.</p>
-        <div class="card-actions">
-          <a href="planes.html#plan-interoperabilidad" class="btn btn-primary btn-sm">Ver plan y precio ↗</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-top">
-          <span class="card-tag">A medida</span>
-        </div>
-        <h3>Plataformas diseñadas para tu negocio</h3>
-        <p>Software a medida según la necesidad real de tu empresa, con arquitectura lista para escalar.</p>
-        <div class="card-actions">
-          <a href="planes.html#plan-a-medida" class="btn btn-primary btn-sm">Ver plan y precio ↗</a>
-        </div>
-      </article>
-    </div>
-
-    <p style="text-align:center;margin-top:28px;">
-      <a href="planes.html" class="btn btn-primary">Ver planes y precios completos ↗</a>
-    </p>
-  </section>
-
-  <section class="proyectos" id="proyectos">
-    <div class="section-head">
-      <p class="section-eyebrow">// proyectos</p>
-      <h2>Nuestros proyectos</h2>
-      <p class="free-badge">✓ Proyectos que puedes usar y probar gratis</p>
-    </div>
-
-    <div class="cards">
-      <article class="card">
-        <div class="card-top">
-          <span class="card-tag">Gastos grupales</span>
-        </div>
-        <h3>Evenly</h3>
-        <p>
-          Divide gastos de viajes o grupos sin cálculos manuales: registra lo que pagó cada uno
-          y Evenly calcula quién le debe a quién, simplificando las deudas al mínimo de transferencias.
-        </p>
-        <div class="card-actions">
-          <a href="https://cavedevz.com/evenly/" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Ver sitio ↗</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-top">
-          <span class="card-tag">Fintech</span>
-        </div>
-        <h3>Finance Service</h3>
-        <p>
-          Plataforma de finanzas personales que procesa extractos bancarios de forma automática,
-          extrae los movimientos y los organiza en un panel claro para llevar el control del dinero.
-        </p>
-        <div class="card-actions">
-          <a href="https://finance.cavedevz.com" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Ver sitio ↗</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-top">
-          <span class="card-tag">Fitness</span>
-        </div>
-        <h3>Momentum</h3>
-        <p>
-          Entrenamiento con plan y progreso que se nota. Rutinas de gimnasio personalizadas,
-          con seguimiento de avances construido sobre Firebase.
-        </p>
-        <div class="card-actions">
-          <a href="https://cavedevz.com/momentum/" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Ver sitio ↗</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-top">
-          <span class="card-tag">Logística</span>
-        </div>
-        <h3>Puntos Colaborativos Falabella</h3>
-        <p>
-          Mapa interactivo para que vendedores encuentren su punto de recolección colaborativa
-          más cercano, con distancias calculadas en tiempo real y filtros por zona y disponibilidad.
-        </p>
-        <div class="card-actions">
-          <a href="https://puntos-colaborativos-falabella.cavedevz.com" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Ver sitio ↗</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-top">
-          <span class="card-tag">Personal</span>
-        </div>
-        <h3>Trip Planner</h3>
-        <p>
-          Aplicación para planificar viajes de principio a fin: itinerario día a día, presupuesto
-          y todo lo necesario para organizar tu próximo viaje en un solo lugar.
-        </p>
-        <div class="card-actions">
-          <a href="https://cavedevz.com/viaje-2027/" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Ver sitio ↗</a>
-        </div>
-      </article>
-
-      <article class="card card-more">
-        <div class="card-more-inner">
-          <p class="more-icon">+</p>
-          <p>¿Quieres el detalle completo de cada proyecto?</p>
-          <a href="proyectos.html" class="link-inline">Ver en profundidad ↗</a>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="about" id="about">
-    <div class="section-head">
-      <p class="section-eyebrow">// about</p>
-      <h2>Quién está detrás de CaveDevz</h2>
-    </div>
-    <div class="about-grid">
-      <p class="about-text">
-        Soy Ingeniero Civil Industrial, con background en planificación comercial y estrategia de
-        negocios en empresas como Falabella, Agrosuper y Grupo Axo. Esa mezcla —entender un negocio
-        desde adentro y saber programar— es la base de CaveDevz: no construyo software genérico,
-        automatizo los mismos procesos que he vivido manejar a mano.
-      </p>
-      <div class="about-badges">
-        <span>JavaScript</span>
-        <span>Python</span>
-        <span>Node.js</span>
-        <span>Firebase</span>
-        <span>PostgreSQL</span>
-        <span>Planificación Estratégica</span>
       </div>
     </div>
-    <p style="text-align:center;margin-top:28px;">
-      <a href="about.html" class="link-inline">Conoce mi historia completa ↗</a>
-    </p>
   </section>
 
-  <section class="contacto" id="contacto">
-    <div class="section-head center">
-      <p class="section-eyebrow">// contacto</p>
-      <h2>Estamos listos para tu próximo proyecto</h2>
-      <p class="contact-sub">¿Tienes un proyecto en mente o quieres conversar? Escríbenos.</p>
+  <!-- PAINS -->
+  <section class="block alt">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="kicker">El problema</span><h2>¿Te suena alguno de estos?</h2></div>
+      <div class="pains">
+        <div class="pain reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg><p>Alguien arma el mismo reporte en Excel todas las mañanas.</p></div>
+        <div class="pain reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62L18.3 9.38a1 1 0 0 0-.78-.38H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg><p>No sabes en tiempo real dónde van tus despachos o retiros.</p></div>
+        <div class="pain reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><p>Te enteras de los atrasos cuando el cliente ya reclamó.</p></div>
+        <div class="pain reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg><p>El stock y las ventas viven en planillas que nadie actualiza.</p></div>
+        <div class="pain reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><p>Revisas productos o pedidos uno por uno, a mano.</p></div>
+        <div class="pain reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8M12 17.5v-11"/></svg><p>Las rendiciones de gastos se pierden entre correos, fotos y firmas.</p></div>
+      </div>
     </div>
-    <div class="contact-links">
-      <a href="https://wa.me/56992259960" target="_blank" rel="noopener" class="contact-link">
-        <span class="contact-icon-row">
-          <svg viewBox="0 0 448 512" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7 .9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
-          <span>WhatsApp</span>
-        </span>
-        <strong>Abrir chat ↗</strong>
-      </a>
-      <a href="mailto:tmontes30@gmail.com?subject=Contacto%20desde%20CaveDevz&body=Hola%20Tom%C3%A1s%2C%20te%20escribo%20desde%20tu%20sitio%20CaveDevz..." class="contact-link">
-        <span>Email</span>
-        <strong>tmontes30@gmail.com</strong>
-        <small class="contact-hint">Se abre con un mensaje ya escrito — solo presiona enviar</small>
-      </a>
-      <a href="https://www.linkedin.com/in/tomas-montesa/" target="_blank" rel="noopener" class="contact-link">
-        <span>Tomás Montes</span>
-        <strong>tmontesa</strong>
-      </a>
+  </section>
+
+  <!-- SOLUTIONS -->
+  <section class="block" id="soluciones">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="kicker">Soluciones</span><h2>Dos formas de trabajar juntos</h2><p>Parto de tu proceso real, no de un software genérico que tu equipo tenga que adaptar.</p></div>
+      <div class="lines">
+        <article class="line reveal">
+          <span class="mono">Línea 1</span>
+          <h3>Para equipos de operaciones</h3>
+          <p>Paneles, alertas y herramientas internas que reemplazan planillas y tareas repetitivas.</p>
+          <ul class="checks">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Paneles en vivo de rutas, pedidos o indicadores</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Alertas automáticas a Teams o por correo</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Robots que revisan cientos de productos por ti</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Flujos de aprobación, como la rendición de gastos</li>
+          </ul>
+          <div class="line-foot"><span><b>Casos:</b> rutas · alertas · excepciones · Rendify</span><a class="link-arrow" href="#casos">Ver casos →</a></div>
+        </article>
+        <article class="line reveal">
+          <span class="mono">Línea 2</span>
+          <h3>Para pymes que venden</h3>
+          <p>Tu tienda online y tu sistema de gestión en uno, con una app en tu celular.</p>
+          <ul class="checks">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Tienda online con pagos por Mercado Pago</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Stock por talla, color o modelo, al día solo</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Ventas y utilidades reales, con costos y comisiones</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>App en el celular con aviso de cada venta</li>
+          </ul>
+          <div class="line-foot"><span><b>Caso:</b> The White Hilux</span><a class="link-arrow" href="#twh">Ver el caso →</a></div>
+        </article>
+      </div>
     </div>
-    <p style="text-align:center;margin-top:28px;">
-      <a href="contacto.html" class="link-inline">Ver todas las formas de contacto y pedir cotización ↗</a>
-    </p>
+  </section>
+
+  <!-- CASES -->
+  <section class="block alt" id="casos">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="kicker">Casos reales</span><h2>Herramientas que hoy usan equipos de verdad</h2><p>Proyectos hechos para la operación de un retailer líder en Chile. Por confidencialidad no muestro su nombre ni sus datos: las imágenes son recreaciones con datos de ejemplo.</p></div>
+
+      <div class="case reveal">
+        <div>
+          <div class="chips"><span class="chip">Retail</span><span class="chip">Logística</span><span class="chip">Panel en vivo</span></div>
+          <h3>Visibilidad en vivo de las rutas de retiro</h3>
+          <div class="psr">
+            <div><b>Problema</b><p>Las jefaturas no podían ver durante el día qué retiros iban cumplidos, atrasados o con menos cajas de las planificadas.</p></div>
+            <div><b>Solución</b><p>Un panel que lee las rutas del sistema de ruteo y muestra el avance por camión y por vendedor. Se actualiza solo cada hora, con los datos cifrados y acceso con usuario y clave.</p></div>
+            <div class="res"><b>Resultado</b><p>Se usa todos los días para seguir la operación, sin armar reportes a mano.</p></div>
+          </div>
+        </div>
+        <div>
+          <div class="panel" aria-hidden="true">
+            <div class="panel-top"><span class="panel-title">Avance por vendedor</span><span class="mono" style="color:var(--faint)">Actualizado 11:00</span></div>
+            <div class="row"><span>Vendedor A</span><div class="bar"><i style="width:100%"></i></div><span class="tag ok">Retirado</span></div>
+            <div class="row"><span>Vendedor B</span><div class="bar"><i style="width:100%"></i></div><span class="tag ok">Retirado</span></div>
+            <div class="row"><span>Vendedor C</span><div class="bar"><i style="width:60%"></i></div><span class="tag warn">12 de 20 cajas</span></div>
+            <div class="row"><span>Vendedor D</span><div class="bar"><i style="width:4%"></i></div><span class="tag bad">Sin visita</span></div>
+            <div class="row"><span>Vendedor E</span><div class="bar"><i style="width:40%"></i></div><span class="tag info">En camino</span></div>
+          </div>
+          <p class="sample">Recreación con datos de ejemplo</p>
+        </div>
+      </div>
+
+      <div class="mini-cases">
+        <article class="mini reveal">
+          <div class="mini-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></div>
+          <h4>Alertas automáticas de atrasos</h4>
+          <p>Cada mañana, un robot arma el reporte de atrasos y lo deja en Teams antes de que el equipo empiece.</p>
+          <details>
+            <summary>Ver detalle</summary>
+            <div class="psr">
+              <div><b>Problema</b><p>Revisar a diario un panel, descargar tablas y armar a mano el resumen de qué vendedores venían atrasados.</p></div>
+              <div><b>Solución</b><p>Un bot que todos los días a las 10:00 descarga los datos, arma un Excel con todos los vendedores y manda a Teams los KPIs del día y el top 10 en riesgo.</p></div>
+            </div>
+          </details>
+          <p class="mini-result"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>El reporte llega solo, todos los días a la misma hora.</p>
+        </article>
+        <article class="mini reveal">
+          <div class="mini-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18"/><rect x="3" y="3" width="18" height="18" rx="2"/></svg></div>
+          <h4>Torre de control de excepciones</h4>
+          <p>Reglas claras para decidir, orden por orden, si una falla fue del transporte o del vendedor.</p>
+          <details>
+            <summary>Ver detalle</summary>
+            <div class="psr">
+              <div><b>Problema</b><p>Las órdenes no retiradas a tiempo se excepcionaban sin un criterio común, y era difícil explicar cada decisión.</p></div>
+              <div><b>Solución</b><p>Un motor de reglas que cruza visitas, horarios y recepción de cada bulto, con un panel para revisar cada orden y un documento de reglas para el equipo.</p></div>
+            </div>
+          </details>
+          <p class="mini-result"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Cada decisión queda explicada y se puede revisar.</p>
+        </article>
+        <article class="mini reveal">
+          <div class="mini-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
+          <h4>Robots de revisión en lote</h4>
+          <p>Revisan cientos de productos por comuna: si están publicados y qué fecha y costo de entrega ve el cliente.</p>
+          <details>
+            <summary>Ver detalle</summary>
+            <div class="psr">
+              <div><b>Problema</b><p>Revisar producto por producto y comuna por comuna, a mano, si cada uno estaba publicado y con qué promesa de entrega.</p></div>
+              <div><b>Solución</b><p>Robots que hacen la búsqueda como lo haría un cliente y entregan un reporte con historial y exportación a Excel.</p></div>
+            </div>
+          </details>
+          <p class="mini-result"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Lo que era revisión manual ahora corre solo.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RENDIFY -->
+  <section class="block" id="rendify">
+    <div class="wrap feature">
+      <div class="feature-copy reveal">
+        <span class="badge">Producto · Para empresas</span>
+        <h2>Rendify: rendición de gastos sin papeles ni correos</h2>
+        <p class="lead">Tu equipo rinde con una foto de la boleta y la rendición avanza sola por las aprobaciones que definas. Ya la usan empresas en Chile.</p>
+        <ol class="steps">
+          <li><b>Rindes con foto de la boleta</b><span>Una sola pantalla, o carga masiva desde Excel.</span></li>
+          <li><b>Aprueba tu jefatura</b><span>O la rechaza con un comentario para corregirla.</span></li>
+          <li><b>Aprueba finanzas</b><span>Solo si el monto supera el mínimo que definas.</span></li>
+          <li><b>Pagada</b><span>Todo queda con historial, sin que nadie lo pueda alterar.</span></li>
+        </ol>
+        <ul class="feat-grid">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Flujos de aprobación por niveles y montos</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Áreas, categorías y monedas propias</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Nadie aprueba su propia rendición</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Cada empresa ve solo lo suyo</li>
+        </ul>
+        <a class="btn btn-primary" href="https://wa.me/56992259960?text=Hola%20Tom%C3%A1s%2C%20quiero%20saber%20m%C3%A1s%20de%20Rendify%20para%20mi%20empresa." target="_blank" rel="noopener">Quiero Rendify para mi empresa</a>
+      </div>
+      <div class="reveal">
+        <div class="rf" aria-hidden="true">
+          <div class="rf-top">
+            <svg viewBox="0 0 32 32"><defs><linearGradient id="rfg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b84ff"/><stop offset="1" stop-color="#2a4fd6"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#rfg)"/><path d="M9 10h14M9 16h14M9 22h8" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+            Rendify <small>Empresa Ejemplo</small>
+          </div>
+          <div class="rf-body">
+            <div class="rf-card">
+              <div class="rf-head">
+                <div><b>Visita a clientes · Concepción</b><div class="rf-sub">Camila Rojas · Área Comercial</div></div>
+                <span class="amt">$184.300</span>
+              </div>
+              <div class="rf-items">
+                <div class="rf-item"><span><i>PA</i>Pasaje aéreo</span><span>$96.500</span></div>
+                <div class="rf-item"><span><i>HO</i>Hotel, 1 noche</span><span>$62.000</span></div>
+                <div class="rf-item"><span><i>AL</i>Almuerzo con cliente</span><span>$25.800</span></div>
+              </div>
+            </div>
+            <div class="rf-card rf-flow">
+              <div class="rf-step done"><span class="rf-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Enviada a aprobación<small>Lun 09:12</small></div>
+              <div class="rf-step done"><span class="rf-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Aprobó jefatura<small>Lun 11:40</small></div>
+              <div class="rf-step now"><span class="rf-dot">3</span>Aprobación de finanzas<small>Pendiente</small></div>
+              <div class="rf-step"><span class="rf-dot">4</span>Pagada<small>—</small></div>
+            </div>
+          </div>
+        </div>
+        <p class="sample">Recreación con datos de ejemplo</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE WHITE HILUX -->
+  <section class="block alt" id="twh">
+    <div class="wrap feature reverse">
+      <div class="feature-copy reveal">
+        <span class="badge">Caso · Pyme que vende</span>
+        <h2>The White Hilux: tienda online, sistema de gestión y app en el celular</h2>
+        <p class="lead">Para esta marca chilena de ropa off road construí la tienda online y todo el sistema para operarla: desde que alguien compra hasta saber cuánto se ganó.</p>
+        <ul class="feat-grid">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Pago con Mercado Pago y seguimiento del pedido</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Stock por talla, color y diseño, que se descuenta al pagar</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Utilidades reales: costo, envío y comisión de cada venta</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Compras a proveedores y recuperación de la inversión</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Visitas, embudo de compra y recordatorio de carritos abandonados</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>App en el iPhone: aviso de cada venta y venta manual en segundos</li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://wa.me/56992259960?text=Hola%20Tom%C3%A1s%2C%20tengo%20una%20pyme%20y%20quiero%20una%20tienda%20online%20con%20sistema%20de%20gesti%C3%B3n." target="_blank" rel="noopener">Quiero algo así para mi pyme</a>
+          <a class="btn btn-ghost" href="https://thewhitehilux.cavedevz.com" target="_blank" rel="noopener">Ver la tienda en vivo ↗</a>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="phone-stage" aria-hidden="true">
+          <div class="push"><span class="push-ico">TWH</span><div><b>Nueva venta · $34.990</b><span>Polerón negro talla L · Pagado</span></div></div>
+          <div class="phone">
+            <div class="phone-screen">
+              <div class="ph-status"><span>9:41</span><span>●●● ▮</span></div>
+              <div class="ph-head"><b>Ventas</b><span class="twh-mark">TWH</span></div>
+              <div class="ph-body">
+                <div class="ph-kpis">
+                  <div class="ph-kpi"><small>Ventas del mes</small><b>$1.245.600</b></div>
+                  <div class="ph-kpi"><small>Pedidos</small><b>48</b></div>
+                  <div class="ph-kpi"><small>Ticket promedio</small><b>$25.950</b></div>
+                  <div class="ph-kpi"><small>Utilidad</small><b>$512.300</b></div>
+                </div>
+                <div class="ph-chart"><small>Ventas por día</small>
+                  <div class="ph-bars"><i style="height:35%"></i><i style="height:55%"></i><i style="height:40%"></i><i style="height:70%"></i><i style="height:50%"></i><i class="hi" style="height:92%"></i><i style="height:62%"></i></div>
+                </div>
+                <div class="ph-list">
+                  <div class="ph-li"><span>Polera Escudo · M</span><em>Pagado</em></div>
+                  <div class="ph-li"><span>Jockey Race Dept.</span><em>Pagado</em></div>
+                  <div class="ph-li"><span>Sticker TWH</span><em>Pagado</em></div>
+                </div>
+              </div>
+              <div class="ph-nav"><span>Pedidos</span><span class="on">Ventas</span><span><span class="ph-plus">+</span></span><span>Productos</span><span>Más</span></div>
+            </div>
+          </div>
+        </div>
+        <p class="sample" style="text-align:center">Recreación con datos de ejemplo</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="block" id="proceso">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="kicker">Cómo trabajo</span><h2>Simple y sin sorpresas</h2></div>
+      <div class="process">
+        <div class="proc reveal"><span class="num">01</span><h3>Diagnóstico gratis</h3><p>Conversamos tu proceso en una llamada corta y te digo cómo lo resolvería. Sin costo ni compromiso.</p></div>
+        <div class="proc reveal"><span class="num">02</span><h3>Propuesta con precio cerrado</h3><p>Antes de empezar sabes exactamente qué vas a recibir, cuánto cuesta y en cuánto tiempo.</p></div>
+        <div class="proc reveal"><span class="num">03</span><h3>Implementación y mantención</h3><p>Lo dejo funcionando con tu equipo y, si quieres, sigo a cargo del soporte y los ajustes cada mes.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="block alt" id="sobre-mi">
+    <div class="wrap">
+      <div class="about reveal">
+        <img src="assets/tomas-montes.png" alt="Tomás Montes" width="150" height="150" loading="lazy">
+        <div>
+          <h2>Entiendo tu negocio porque lo he vivido</h2>
+          <p>Soy Tomás Montes, Ingeniero Civil Industrial. Trabajo en operaciones de retail y e-commerce: planificación comercial, logística y marketplace. Antes fui cofundador de un taller de bicicletas durante casi ocho años.</p>
+          <p>Por eso parto entendiendo cómo funciona tu operación, y después la programo. No vendo software genérico: construyo la herramienta que tu equipo necesita.</p>
+          <a class="link-arrow" href="https://www.linkedin.com/in/tomas-montesa/" target="_blank" rel="noopener">Ver mi LinkedIn ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FREE APPS -->
+  <section class="block" style="padding-block: clamp(44px, 5vw, 64px)">
+    <div class="wrap apps reveal">
+      <div>
+        <h2>También hago herramientas gratis</h2>
+        <p>Apps simples para el día a día que puedes usar hoy, sin costo.</p>
+      </div>
+      <div class="app-links">
+        <a href="https://cavedevz.com/evenly/" target="_blank" rel="noopener">Evenly</a>
+        <a href="https://finance.cavedevz.com" target="_blank" rel="noopener">Finance</a>
+        <a href="https://cavedevz.com/momentum/" target="_blank" rel="noopener">Momentum</a>
+        <a href="https://puntos-colaborativos-falabella.cavedevz.com" target="_blank" rel="noopener">Puntos Colaborativos</a>
+        <a href="https://cavedevz.com/viaje-2027/" target="_blank" rel="noopener">Trip Planner</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="block alt" id="contacto">
+    <div class="wrap contact">
+      <div class="reveal">
+        <span class="kicker">Contacto</span>
+        <h2>¿Tienes un proceso que le quita horas a tu equipo?</h2>
+        <p class="lead">Cuéntamelo y te digo cómo lo resolvería, sin costo. Respondo en menos de 24 horas.</p>
+        <a class="btn btn-primary btn-lg" href="https://wa.me/56992259960?text=Hola%20Tom%C3%A1s%2C%20quiero%20agendar%20un%20diagn%C3%B3stico%20gratis%20para%20mi%20empresa." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2z"/></svg>
+          Escríbeme por WhatsApp
+        </a>
+        <div class="channels">
+          <a class="channel" href="mailto:tmontes30@gmail.com?subject=Diagn%C3%B3stico%20CaveDevz">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            <div><small>Email</small><b>tmontes30@gmail.com</b></div>
+          </a>
+          <a class="channel" href="https://www.linkedin.com/in/tomas-montesa/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            <div><small>LinkedIn</small><b>Tomás Montes</b></div>
+          </a>
+        </div>
+      </div>
+
+      <form id="contactForm" class="form reveal" action="https://formsubmit.co/tmontes30@gmail.com" method="POST">
+        <h3>O déjame tus datos y te contacto</h3>
+        <input type="hidden" name="_subject" value="Diagnóstico CaveDevz">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://cavedevz.com/?enviado=1">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+        <div class="row2">
+          <label class="field"><span>Nombre</span><input type="text" name="Nombre" autocomplete="name" required></label>
+          <label class="field"><span>Empresa</span><input type="text" name="Empresa" autocomplete="organization"></label>
+        </div>
+        <label class="field"><span>Email</span><input type="email" name="_replyto" autocomplete="email" required></label>
+        <label class="field"><span>¿Qué te gustaría resolver?</span><textarea name="Mensaje" required placeholder="Ej: armamos a mano un reporte de despachos todos los días."></textarea></label>
+        <button type="submit" class="btn btn-primary btn-lg">Enviar</button>
+        <p class="form-note">Te respondo directo a tu correo.</p>
+      </form>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
-  <p>© <span id="year"></span> CaveDevz. Construido con HTML, CSS y JS puro.</p>
-  <p class="footer-tip">Tip: presiona <kbd>/</kbd> para abrir la terminal</p>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> CaveDevz · Herramientas a medida para empresas en Chile</span>
+    <nav aria-label="Pie de página">
+      <a href="#soluciones">Soluciones</a>
+      <a href="#casos">Casos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
 </footer>
 
-<div class="quick-actions">
-  <button class="terminal-trigger" id="terminalTrigger" aria-label="Abrir terminal (tecla /)">&gt;_</button>
-  <a href="https://wa.me/56992259960" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chatear por WhatsApp">
-    <svg viewBox="0 0 448 512" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7 .9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
-    <span class="whatsapp-float-text">Hablemos</span>
-  </a>
-</div>
+<a class="wa-float" href="https://wa.me/56992259960?text=Hola%20Tom%C3%A1s%2C%20quiero%20agendar%20un%20diagn%C3%B3stico%20gratis%20para%20mi%20empresa." target="_blank" rel="noopener" aria-label="Escríbeme por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2z"/></svg>
+</a>
 
-<div class="terminal-overlay" id="terminalOverlay" hidden>
-  <div class="terminal-window" role="dialog" aria-modal="true" aria-label="Terminal CaveDevz">
-    <div class="terminal-titlebar">
-      <span class="term-dot term-dot-red"></span>
-      <span class="term-dot term-dot-yellow"></span>
-      <span class="term-dot term-dot-green"></span>
-      <span class="terminal-title">guest@cavedevz: ~</span>
-    </div>
-    <div class="terminal-body" id="terminalBody">
-      <p>Bienvenido a CaveDevz. Escribe <strong>help</strong> para ver los comandos — hay algunos solo por diversión (prueba <strong>matrix</strong> o <strong>guess</strong>).</p>
-    </div>
-    <div class="terminal-input-row">
-      <span class="terminal-prompt">guest@cavedevz:~$</span>
-      <input type="text" id="terminalInput" class="terminal-input" autocomplete="off" spellcheck="false" autocapitalize="off" aria-label="Comando de terminal">
-    </div>
-  </div>
-</div>
-
-<script src="js/main.js"></script>
+<script src="js/site.js"></script>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
