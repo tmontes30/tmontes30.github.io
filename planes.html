@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Planes y precios — CaveDevz</title>
-<meta name="description" content="Precios de referencia en CLP: costo fijo inicial y mantención mensual para automatización, paneles e integraciones, interoperabilidad y plataformas a medida. Diagnóstico gratis.">
+<title>Planes — CaveDevz</title>
+<meta name="description" content="Simula cuánto tiempo y plata pierde tu equipo en tareas manuales y recibe una propuesta a tu medida: diagnóstico gratis, precio cerrado y mantención mensual opcional.">
 <link rel="canonical" href="https://cavedevz.com/planes.html">
 <meta name="theme-color" content="#0b0c10">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CL">
 <meta property="og:site_name" content="CaveDevz">
 <meta property="og:url" content="https://cavedevz.com/planes.html">
-<meta property="og:title" content="Planes y precios — CaveDevz">
-<meta property="og:description" content="Precios de referencia en CLP: costo fijo inicial y mantención mensual para automatización, paneles e integraciones, interoperabilidad y plataformas a medida. Diagnóstico gratis.">
+<meta property="og:title" content="Planes — CaveDevz">
+<meta property="og:description" content="Simula cuánto tiempo y plata pierde tu equipo en tareas manuales y recibe una propuesta a tu medida: diagnóstico gratis, precio cerrado y mantención mensual opcional.">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Planes y precios — CaveDevz">
-<meta name="twitter:description" content="Precios de referencia en CLP: costo fijo inicial y mantención mensual para automatización, paneles e integraciones, interoperabilidad y plataformas a medida. Diagnóstico gratis.">
+<meta name="twitter:title" content="Planes — CaveDevz">
+<meta name="twitter:description" content="Simula cuánto tiempo y plata pierde tu equipo en tareas manuales y recibe una propuesta a tu medida: diagnóstico gratis, precio cerrado y mantención mensual opcional.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -52,96 +52,83 @@
 <main id="main">
   <section class="page-hero">
     <div class="wrap">
-      <span class="eyebrow">Planes y precios</span>
-      <h1>Costo fijo inicial, sin sorpresas</h1>
-      <p class="lead">Diagnóstico gratis, una propuesta cerrada antes de empezar y una mantención mensual simple una vez que tu herramienta está funcionando.</p>
+      <span class="eyebrow">Planes</span>
+      <h1>¿Cuánto te cuesta hoy hacerlo a mano?</h1>
+      <p class="lead">Cada empresa necesita algo distinto, así que no trabajo con precios fijos: te armo una propuesta a tu medida. Usa el simulador para ver cuánto tiempo y plata se va hoy en tareas manuales.</p>
       
     </div>
   </section>
 
-  <section class="block">
+  <section class="block" id="simulador">
     <div class="wrap">
+      <div class="sim">
+        <form class="sim-in" id="simForm" onsubmit="return false">
+          <div class="sim-step">
+            <span class="sim-num">1</span>
+            <div class="sim-body">
+              <h2>¿Qué le quita tiempo a tu equipo?</h2>
+              <p class="sim-help">Marca todo lo que aplique.</p>
+              <div class="picks">
+                <label class="pick"><input type="checkbox" name="dolor" value="reportes" data-tool="Reporte automático"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>Armar reportes a mano</span></label>
+                <label class="pick"><input type="checkbox" name="dolor" value="seguimiento" data-tool="Panel en vivo"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62L18.3 9.38a1 1 0 0 0-.78-.38H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>Revisar dónde van despachos o pedidos</span></label>
+                <label class="pick"><input type="checkbox" name="dolor" value="atrasos" data-tool="Alertas preventivas"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Enterarse tarde de los atrasos</span></label>
+                <label class="pick"><input type="checkbox" name="dolor" value="revision" data-tool="Robot de revisión"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>Revisar productos o datos uno por uno</span></label>
+                <label class="pick"><input type="checkbox" name="dolor" value="aprobaciones" data-tool="Flujo de aprobación (Rendify)"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8M12 17.5v-11"/></svg>Aprobar gastos o solicitudes por correo</span></label>
+                <label class="pick"><input type="checkbox" name="dolor" value="stock" data-tool="Sistema de gestión"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg>Llevar stock y ventas en planillas</span></label>
+              </div>
+            </div>
+          </div>
+          <div class="sim-step">
+            <span class="sim-num">2</span>
+            <div class="sim-body">
+              <h2>¿Cuánto tiempo se va en eso?</h2>
+              <div class="sim-range">
+            <div class="sim-range-top"><label for="simPeople">Personas que lo hacen</label><output id="simPeople-out" for="simPeople">3</output></div>
+            <input type="range" id="simPeople" min="1" max="30" step="1" value="3" data-unit="">
+          </div>
+              <div class="sim-range">
+            <div class="sim-range-top"><label for="simHours">Horas a la semana por persona</label><output id="simHours-out" for="simHours">5</output></div>
+            <input type="range" id="simHours" min="1" max="30" step="1" value="5" data-unit=" h">
+          </div>
+              <div class="sim-range">
+            <div class="sim-range-top"><label for="simCost">Costo aproximado de una hora de trabajo</label><output id="simCost-out" for="simCost">10000</output></div>
+            <input type="range" id="simCost" min="5000" max="40000" step="1000" value="10000" data-unit="$">
+          </div>
+            </div>
+          </div>
+        </form>
+
+        <aside class="sim-out" aria-live="polite">
+          <span class="sim-label">Hoy se van al año</span>
+          <div class="sim-big"><b id="simHoursYear">720</b><span>horas</span></div>
+          <div class="sim-money"><b id="simMoneyYear">$7.200.000</b><span>en tiempo de tu equipo</span></div>
+          <div class="sim-equiv" id="simEquiv">Es como tener a una persona dedicada 4 meses al año solo a esto.</div>
+          <div class="sim-rec">
+            <span class="sim-label">Lo que te propondría</span>
+            <ul id="simTools"><li class="empty">Marca arriba lo que le quita tiempo a tu equipo.</li></ul>
+          </div>
+          <a class="btn btn-primary btn-lg" id="simCta" href="https://wa.me/56992259960?text=Hola%20Tom%C3%A1s%2C%20quiero%20agendar%20un%20diagn%C3%B3stico%20gratis%20para%20mi%20empresa." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2z"/></svg>Cotizar mi solución</a>
+          <p class="sim-note">Estimación con tus datos (48 semanas al año). En el diagnóstico gratis la afinamos con tu proceso real y te envío una propuesta con precio cerrado.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="kicker">Cómo se arma el precio</span><h2>A tu medida, sin sorpresas</h2></div>
       <div class="process">
-        <div class="proc reveal"><span class="num">01</span><h3>Diagnóstico gratis</h3><p>Conversamos tu problema sin costo ni compromiso y definimos el alcance real de la solución.</p></div>
-        <div class="proc reveal"><span class="num">02</span><h3>Costo fijo inicial</h3><p>Una propuesta cerrada antes de empezar: sabes exactamente cuánto cuesta el desarrollo y la implementación.</p></div>
-        <div class="proc reveal"><span class="num">03</span><h3>Mantención mensual</h3><p>Una vez funcionando, una cuota mensual cubre soporte, monitoreo y ajustes menores.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block alt" id="precios">
-    <div class="wrap">
-      <div class="sec-head reveal"><span class="kicker">Precios de referencia</span><h2>Cuánto cuesta cada solución</h2></div>
-      <div class="grid-2 prices">
-        <article class="card price reveal">
-          <span class="badge" style="align-self:flex-start;margin:0 0 14px">Automatización</span>
-          <h3>Robots y alertas automáticas</h3>
-          <p>Tareas repetitivas que corren solas: descargas, cruces de datos, reportes y alertas a tu equipo.</p>
-          <div class="price-tiers">
-            <div><small>Costo inicial</small><b>Desde $350.000</b></div>
-            <div><small>Mantención mensual</small><b>Desde $25.000</b></div>
-          </div>
-          <a class="btn btn-primary" href="https://wa.me/56992259960?text=Hola%20Tom%C3%A1s%2C%20quiero%20cotizar%3A%20Automatizaci%C3%B3n%20y%20alertas" target="_blank" rel="noopener">Pedir cotización</a>
-        </article>
-        <article class="card price reveal">
-          <span class="badge" style="align-self:flex-start;margin:0 0 14px">Integraciones</span>
-          <h3>Paneles y visibilidad de datos</h3>
-          <p>Conectamos tus sistemas, planillas y bases de datos en un panel que muestra la información en vivo.</p>
-          <div class="price-tiers">
-            <div><small>Costo inicial</small><b>Desde $600.000</b></div>
-            <div><small>Mantención mensual</small><b>Desde $40.000</b></div>
-          </div>
-          <a class="btn btn-primary" href="https://wa.me/56992259960?text=Hola%20Tom%C3%A1s%2C%20quiero%20cotizar%3A%20Paneles%20e%20integraciones" target="_blank" rel="noopener">Pedir cotización</a>
-        </article>
-        <article class="card price reveal">
-          <span class="badge" style="align-self:flex-start;margin:0 0 14px">Interoperabilidad</span>
-          <h3>Sistemas que se hablan entre sí</h3>
-          <p>Sincronizamos plataformas que no fueron pensadas para comunicarse, sin errores ni duplicados.</p>
-          <div class="price-tiers">
-            <div><small>Costo inicial</small><b>Desde $900.000</b></div>
-            <div><small>Mantención mensual</small><b>Desde $50.000</b></div>
-          </div>
-          <a class="btn btn-primary" href="https://wa.me/56992259960?text=Hola%20Tom%C3%A1s%2C%20quiero%20cotizar%3A%20Interoperabilidad" target="_blank" rel="noopener">Pedir cotización</a>
-        </article>
-        <article class="card price reveal">
-          <span class="badge" style="align-self:flex-start;margin:0 0 14px">A medida</span>
-          <h3>Plataformas para tu negocio</h3>
-          <p>Software completo según la necesidad real de tu empresa, con arquitectura lista para escalar.</p>
-          <div class="price-tiers">
-            <div><small>Costo inicial</small><b>Desde $1.500.000</b></div>
-            <div><small>Mantención mensual</small><b>Desde $60.000</b></div>
-          </div>
-          <a class="btn btn-primary" href="https://wa.me/56992259960?text=Hola%20Tom%C3%A1s%2C%20quiero%20cotizar%3A%20Plataforma%20a%20medida" target="_blank" rel="noopener">Pedir cotización</a>
-        </article>
-      </div>
-      <p class="price-note reveal">Los montos son una referencia inicial en pesos chilenos (CLP). El costo final depende del alcance real de tu proyecto y se confirma en una propuesta cerrada después del diagnóstico, sin sorpresas en el camino.</p>
-    </div>
-  </section>
-
-  <section class="block">
-    <div class="wrap">
-      <div class="sec-head reveal"><span class="kicker">Productos listos</span><h2>Rendify y Gestión para pymes</h2><p>Productos que ya están funcionando y se adaptan a tu empresa. El precio depende de cómo los configures.</p></div>
-      <div class="grid-2">
-        <a class="card reveal" href="casos.html#rendify">
-          <div class="mini-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8M12 17.5v-11"/></svg></div>
-          <h3>Rendify</h3>
-          <p>Rendición de gastos con flujos de aprobación por niveles.</p>
-          <span class="link-arrow">Ver el caso y pedir precio →</span>
-        </a>
-        <a class="card reveal" href="casos.html#gestion">
-          <div class="mini-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
-          <h3>Gestión para pymes</h3>
-          <p>Panel del dueño con pedidos, stock, ventas y utilidades, más app en el celular.</p>
-          <span class="link-arrow">Ver el caso y pedir precio →</span>
-        </a>
+        <div class="proc reveal"><span class="num">01</span><h3>Diagnóstico gratis</h3><p>Conversamos tu proceso sin costo ni compromiso y definimos qué conviene resolver primero.</p></div>
+        <div class="proc reveal"><span class="num">02</span><h3>Propuesta con precio cerrado</h3><p>Según lo que necesitas, te envío por escrito qué vas a recibir, cuánto cuesta y en cuánto tiempo.</p></div>
+        <div class="proc reveal"><span class="num">03</span><h3>Mantención mensual</h3><p>Una vez funcionando, una cuota mensual opcional cubre soporte, monitoreo y ajustes menores.</p></div>
       </div>
     </div>
   </section>
 
   <section class="block alt">
     <div class="wrap cta-band reveal">
-      <h2>Empecemos por el diagnóstico</h2>
-      <p>Es gratis y sin compromiso: solo necesito entender tu problema para darte un precio cerrado.</p>
+      <h2>¿Prefieres conversarlo directo?</h2>
+      <p>Cuéntame tu caso y te digo cómo lo resolvería. El diagnóstico es gratis.</p>
       <div class="cta-row">
         <a class="btn btn-primary btn-lg" href="https://wa.me/56992259960?text=Hola%20Tom%C3%A1s%2C%20quiero%20agendar%20un%20diagn%C3%B3stico%20gratis%20para%20mi%20empresa." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2z"/></svg>Escríbeme por WhatsApp</a>
         <a class="btn btn-ghost btn-lg" href="contacto.html">Otras formas de contacto</a>

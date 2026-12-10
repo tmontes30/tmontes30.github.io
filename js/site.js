@@ -98,4 +98,47 @@
       });
     }, { threshold: 0.35 }).observe(sc);
   });
+
+  // Savings simulator (planes.html): hours and money spent today on manual work
+  var sim = document.getElementById('simForm');
+  if (sim) {
+    var byId = function (id) { return document.getElementById(id); };
+    var WEEKS = 48, MONTH_HOURS = 180;
+    var updateSim = function () {
+      var people = +byId('simPeople').value, hours = +byId('simHours').value, cost = +byId('simCost').value;
+      byId('simPeople-out').textContent = people;
+      byId('simHours-out').textContent = hours + ' h';
+      byId('simCost-out').textContent = '$' + fmt.format(cost);
+      var hoursYear = people * hours * WEEKS;
+      byId('simHoursYear').textContent = fmt.format(hoursYear);
+      byId('simMoneyYear').textContent = '$' + fmt.format(hoursYear * cost);
+      var months = hoursYear / MONTH_HOURS, equiv;
+      if (months >= 24) equiv = 'Es como pagarle a ' + fmt.format(Math.round(months / 12)) + ' personas a tiempo completo solo para esto.';
+      else if (months >= 1) equiv = 'Es como tener a una persona dedicada ' + fmt.format(Math.round(months * 10) / 10) + ' meses al año solo a esto.';
+      else equiv = 'Son ' + fmt.format(Math.round(hoursYear / 8)) + ' días completos de trabajo al año.';
+      byId('simEquiv').textContent = equiv;
+
+      var checked = Array.prototype.slice.call(sim.querySelectorAll('input[name="dolor"]:checked'));
+      var tools = [];
+      checked.forEach(function (c) { if (tools.indexOf(c.dataset.tool) < 0) tools.push(c.dataset.tool); });
+      var list = byId('simTools');
+      list.textContent = '';
+      if (!tools.length) {
+        var empty = document.createElement('li');
+        empty.className = 'empty';
+        empty.textContent = 'Marca arriba lo que le quita tiempo a tu equipo.';
+        list.appendChild(empty);
+      }
+      tools.forEach(function (t) { var li = document.createElement('li'); li.textContent = t; list.appendChild(li); });
+
+      var pains = checked.map(function (c) { return c.parentNode.textContent.trim().toLowerCase(); });
+      var msg = 'Hola Tomás, usé el simulador de CaveDevz. ' +
+        (pains.length ? 'Nos quita tiempo: ' + pains.join(', ') + '. ' : '') +
+        'Son ' + people + ' personas, ' + hours + ' h a la semana cada una (unas ' + fmt.format(hoursYear) + ' h al año). Quiero cotizar una solución.';
+      byId('simCta').href = 'https://wa.me/56992259960?text=' + encodeURIComponent(msg);
+    };
+    sim.addEventListener('input', updateSim);
+    sim.addEventListener('change', updateSim);
+    updateSim();
+  }
 })();

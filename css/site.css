@@ -587,3 +587,43 @@ a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
   .scene [data-at], .scene .bar i[data-at], .scene .stamp[data-at] { transition: none; }
   .scene .flash.pulse, .scene .flash-row.pulse { animation: none; }
 }
+
+/* ===== Simulador (planes.html) ===== */
+.sim { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: clamp(20px, 3vw, 36px); align-items: start; }
+.sim-in { display: grid; gap: 18px; }
+.sim-step { display: flex; gap: 16px; background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: clamp(18px, 2.6vw, 26px); }
+.sim-num { flex-shrink: 0; width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); display: grid; place-items: center; font-weight: 800; font-size: .9rem; }
+.sim-body { flex: 1; min-width: 0; }
+.sim-body h2 { font-size: var(--step-2); margin-bottom: 4px; }
+.sim-help { color: var(--faint); font-size: .88rem; margin-bottom: 14px; }
+.picks { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.pick { position: relative; cursor: pointer; }
+.pick input { position: absolute; opacity: 0; pointer-events: none; }
+.pick span { display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 10px 14px; border: 1px solid var(--border); border-radius: 12px; background: var(--bg-alt); font-size: .9rem; font-weight: 500; transition: border-color .2s ease, background .2s ease; }
+.pick span svg { width: 19px; height: 19px; color: var(--faint); flex-shrink: 0; transition: color .2s ease; }
+.pick:hover span { border-color: var(--faint); }
+.pick input:checked + span { border-color: var(--accent); background: var(--accent-soft); }
+.pick input:checked + span svg { color: var(--accent); }
+.pick input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
+.sim-range { margin-top: 18px; }
+.sim-range-top { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 6px; font-size: .92rem; }
+.sim-range-top label { color: var(--muted); }
+.sim-range-top output { font-weight: 700; font-variant-numeric: tabular-nums; }
+.sim-range input { width: 100%; height: 28px; accent-color: var(--accent); cursor: pointer; }
+.sim-out { position: sticky; top: 86px; background: var(--card); border: 1px solid rgba(139,109,255,.45); border-radius: 18px; padding: clamp(20px, 2.8vw, 28px); display: grid; gap: 14px; box-shadow: 0 0 0 4px var(--accent-soft); }
+.sim-label { color: var(--faint); font-size: .78rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
+.sim-big { display: flex; align-items: baseline; gap: 10px; }
+.sim-big b { font-size: clamp(2.4rem, 1.8rem + 2.4vw, 3.4rem); letter-spacing: -.04em; line-height: 1; font-variant-numeric: tabular-nums; }
+.sim-big span { color: var(--muted); font-size: 1.05rem; }
+.sim-money b { display: block; font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2rem); color: var(--accent); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.sim-money span { color: var(--muted); font-size: .9rem; }
+.sim-equiv { background: var(--bg-alt); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; font-size: .9rem; }
+.sim-rec ul { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 7px; }
+.sim-rec li { display: flex; gap: 8px; font-size: .92rem; font-weight: 500; }
+.sim-rec li::before { content: ''; flex-shrink: 0; width: 8px; height: 8px; margin-top: 8px; border-radius: 50%; background: var(--accent); }
+.sim-rec li.empty { color: var(--faint); font-weight: 400; }
+.sim-rec li.empty::before { display: none; }
+.sim-out .btn { width: 100%; }
+.sim-note { color: var(--faint); font-size: .78rem; }
+@media (max-width: 880px) { .sim { grid-template-columns: 1fr; } .sim-out { position: static; } }
+@media (max-width: 600px) { .picks { grid-template-columns: 1fr; } .sim-step { padding: 16px; gap: 12px; } }
