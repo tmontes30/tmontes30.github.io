@@ -724,7 +724,7 @@ a.pain:hover { border-color: var(--accent); background: var(--card-2); transform
 .trail::after { content: ''; position: absolute; left: 0; top: 7px; height: 2px; background: var(--accent); width: calc(var(--step, 5) * 20%); transition: width .65s linear; }
 .trail.scene .trail-item[data-at]::before { background: var(--bg); box-shadow: none; transition: background .3s ease, box-shadow .3s ease; }
 .trail.scene .trail-item[data-at].on::before { background: var(--accent); }
-.trail.scene .trail-item[data-at="1"].on::before { box-shadow: 0 0 0 4px var(--accent-soft); }
+.trail.scene .trail-item[data-at="5"].on::before { box-shadow: 0 0 0 4px var(--accent-soft); }
 @media (max-width: 880px) {
   .trail::after { left: 7px; top: 0; width: 2px; height: calc(var(--step, 5) * 20%); transition: height .65s linear; }
 }
