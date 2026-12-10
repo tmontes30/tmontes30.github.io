@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Casos reales — CaveDevz</title>
+<meta name="description" content="Panel de rutas en vivo, alertas automáticas de atrasos, torre de control de excepciones y robots de revisión en lote: herramientas reales para equipos de operaciones.">
+<link rel="canonical" href="https://cavedevz.com/casos.html">
+<meta name="theme-color" content="#0b0c10">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta property="og:site_name" content="CaveDevz">
+<meta property="og:url" content="https://cavedevz.com/casos.html">
+<meta property="og:title" content="Casos reales — CaveDevz">
+<meta property="og:description" content="Panel de rutas en vivo, alertas automáticas de atrasos, torre de control de excepciones y robots de revisión en lote: herramientas reales para equipos de operaciones.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Casos reales — CaveDevz">
+<meta name="twitter:description" content="Panel de rutas en vivo, alertas automáticas de atrasos, torre de control de excepciones y robots de revisión en lote: herramientas reales para equipos de operaciones.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Black+Ops+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="index.html" class="logo" aria-label="CaveDevz, inicio">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <defs><linearGradient id="navGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#7c5cff"/><stop offset="100%" stop-color="#22d3ee"/></linearGradient></defs>
+        <path d="M22 20 L12 32 L22 44" stroke="url(#navGrad)" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M42 20 L52 32 L42 44" stroke="url(#navGrad)" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M36 16 L28 48" stroke="url(#navGrad)" stroke-width="5" fill="none" stroke-linecap="round"/>
+      </svg>
+      <span>Cave<em>Devz</em></span>
+    </a>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="soluciones.html">Soluciones</a>
+      <a href="casos.html" aria-current="page">Casos</a>
+      <a href="rendify.html">Rendify</a>
+      <a href="gestion.html">Gestión para pymes</a>
+      <a href="como-trabajo.html">Cómo trabajo</a>
+      <a href="sobre-mi.html">Sobre mí</a>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="contacto.html"><span class="long">Agenda un diagnóstico</span><span class="short">Diagnóstico</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow">Casos reales</span>
+      <h1>Herramientas que hoy se usan todos los días</h1>
+      <p class="lead">Problemas de operación concretos y la herramienta que los resolvió.</p>
+      
+    </div>
+  </section>
+
+  <section style="padding-bottom: clamp(24px, 3vw, 40px)">
+    <div class="wrap">
+      <div class="case-block" id="rutas">
+        <div class="case reveal">
+          <div>
+            <div class="chips"><span class="chip">Logística</span><span class="chip">Panel en vivo</span></div>
+            <h3>Visibilidad en vivo de las rutas de retiro</h3>
+            <div class="psr">
+              <div><b>Problema</b><p>Las jefaturas no podían ver durante el día qué retiros iban cumplidos, atrasados o con menos cajas de las planificadas.</p></div>
+              <div><b>Solución</b><p>Un panel que lee las rutas del sistema de ruteo y muestra el avance por camión y por vendedor. Se actualiza solo cada hora, con los datos cifrados y acceso con usuario y clave.</p></div>
+              <div class="res"><b>Resultado</b><p>Se usa todos los días para seguir la operación, sin armar reportes a mano.</p></div>
+            </div>
+          </div>
+          <div><div class="panel" aria-hidden="true">
+            <div class="panel-top"><span class="panel-title">Avance por vendedor</span><span class="mono" style="color:var(--faint)">Actualizado 11:00</span></div>
+            <div class="kpis">
+              <div class="kpi"><b>38</b><small>Visitas planificadas</small></div>
+              <div class="kpi"><b>29</b><small>Retiradas</small></div>
+              <div class="kpi"><b>3</b><small>Retiró menos</small></div>
+            </div>
+            <div class="row"><span>Vendedor A</span><div class="bar"><i style="width:100%"></i></div><span class="tag ok">Retirado</span></div>
+            <div class="row"><span>Vendedor B</span><div class="bar"><i style="width:100%"></i></div><span class="tag ok">Retirado</span></div>
+            <div class="row"><span>Vendedor C</span><div class="bar"><i style="width:60%"></i></div><span class="tag warn">12 de 20 cajas</span></div>
+            <div class="row"><span>Vendedor D</span><div class="bar"><i style="width:4%"></i></div><span class="tag bad">Sin visita</span></div>
+            <div class="row"><span>Vendedor E</span><div class="bar"><i style="width:40%"></i></div><span class="tag info">En camino</span></div>
+          </div></div>
+        </div>
+      </div>
+      <div class="case-block" id="alertas">
+        <div class="case reveal">
+          <div>
+            <div class="chips"><span class="chip">Operaciones</span><span class="chip">Alerta diaria</span></div>
+            <h3>Alertas automáticas de atrasos</h3>
+            <div class="psr">
+              <div><b>Problema</b><p>Cada mañana alguien tenía que revisar un panel, descargar tablas y armar a mano el resumen de qué vendedores venían atrasados.</p></div>
+              <div><b>Solución</b><p>Un robot que todos los días a las 10:00 descarga los datos, arma un Excel con todos los vendedores y manda a Teams los KPIs del día y los que tienen más riesgo.</p></div>
+              <div class="res"><b>Resultado</b><p>El reporte llega solo, todos los días a la misma hora, y el equipo parte sabiendo dónde actuar.</p></div>
+            </div>
+          </div>
+          <div><div class="teams" aria-hidden="true">
+            <div class="teams-head"><span class="teams-av">BOT</span><div><b>Atrasos del día</b><small>Hoy, 10:00 · canal Operaciones</small></div></div>
+            <div class="teams-kpis">
+              <div><b>1.284</b><small>Órdenes atrasadas</small></div>
+              <div><b>$48 M</b><small>Venta atrasada</small></div>
+              <div><b>212</b><small>A cancelar hoy</small></div>
+              <div><b>97</b><small>Próximas a cancelar</small></div>
+            </div>
+            <h5>Top vendedores con más de 2 días de atraso</h5>
+            <div class="teams-row"><span>1</span><span>Vendedor 0412</span><span>186</span><span class="tag bad">$9,1 M</span></div>
+            <div class="teams-row"><span>2</span><span>Vendedor 1187</span><span>142</span><span class="tag bad">$6,4 M</span></div>
+            <div class="teams-row"><span>3</span><span>Vendedor 0905</span><span>98</span><span class="tag warn">$3,2 M</span></div>
+            <div class="teams-row"><span>4</span><span>Vendedor 2231</span><span>71</span><span class="tag warn">$2,7 M</span></div>
+          </div></div>
+        </div>
+      </div>
+      <div class="case-block" id="excepciones">
+        <div class="case reveal">
+          <div>
+            <div class="chips"><span class="chip">Logística</span><span class="chip">Motor de reglas</span></div>
+            <h3>Torre de control de excepciones</h3>
+            <div class="psr">
+              <div><b>Problema</b><p>Las órdenes no retiradas a tiempo se excepcionaban sin un criterio común, y era difícil explicar cada decisión.</p></div>
+              <div><b>Solución</b><p>Un motor de reglas que cruza visitas, horarios y recepción de cada bulto, y decide orden por orden si la falla fue del transporte o del vendedor. Incluye un panel para revisar cada caso y un documento de reglas para el equipo.</p></div>
+              <div class="res"><b>Resultado</b><p>Cada decisión queda explicada y se puede revisar.</p></div>
+            </div>
+          </div>
+          <div><div class="panel" aria-hidden="true">
+            <div class="panel-top"><span class="panel-title">Órdenes por revisar</span><span class="mono" style="color:var(--faint)">Semana 47</span></div>
+            <div class="verdict">
+              <div class="verdict-row"><div>Orden 7781-204<small>Camión llegó fuera de la ventana del vendedor</small></div><span class="tag info">Transporte</span></div>
+              <div class="verdict-row"><div>Orden 7781-219<small>Bulto listo después de la hora pactada</small></div><span class="tag warn">Vendedor</span></div>
+              <div class="verdict-row"><div>Orden 7781-233<small>Cancelada por el cliente antes del retiro</small></div><span class="tag ok">No aplica</span></div>
+              <div class="verdict-row"><div>Orden 7781-240<small>Sin datos suficientes para decidir</small></div><span class="tag bad">Revisar</span></div>
+            </div>
+          </div></div>
+        </div>
+      </div>
+      <div class="case-block" id="robots">
+        <div class="case reveal">
+          <div>
+            <div class="chips"><span class="chip">E-commerce</span><span class="chip">Robots</span></div>
+            <h3>Robots de revisión en lote</h3>
+            <div class="psr">
+              <div><b>Problema</b><p>Revisar producto por producto y comuna por comuna si cada uno estaba publicado, y qué fecha y costo de entrega veía el cliente.</p></div>
+              <div><b>Solución</b><p>Robots que hacen la búsqueda como lo haría un cliente y entregan un reporte con historial, vista por comuna y exportación a Excel.</p></div>
+              <div class="res"><b>Resultado</b><p>Lo que era revisión manual ahora corre solo.</p></div>
+            </div>
+          </div>
+          <div><div class="panel" aria-hidden="true">
+            <div class="panel-top"><span class="panel-title">Revisión por comuna</span><span class="live">Corriendo · 184/250</span></div>
+            <div class="tbl-wrap"><table class="tbl">
+              <thead><tr><th>SKU</th><th>Las Condes</th><th>Rancagua</th><th>Valparaíso</th></tr></thead>
+              <tbody>
+                <tr><td>8820145</td><td><span class="tag ok">Mañana</span></td><td><span class="tag ok">2 días</span></td><td><span class="tag ok">2 días</span></td></tr>
+                <tr><td>8820152</td><td><span class="tag ok">Hoy</span></td><td><span class="tag warn">5 días</span></td><td><span class="tag ok">3 días</span></td></tr>
+                <tr><td>8820167</td><td><span class="tag bad">No publicado</span></td><td><span class="tag bad">No publicado</span></td><td><span class="tag bad">No publicado</span></td></tr>
+                <tr><td>8820171</td><td><span class="tag ok">Mañana</span></td><td><span class="tag warn">Agotado</span></td><td><span class="tag ok">2 días</span></td></tr>
+                <tr><td>8820189</td><td><span class="tag ok">Hoy</span></td><td><span class="tag ok">2 días</span></td><td><span class="tag ok">2 días</span></td></tr>
+              </tbody>
+            </table></div>
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="kicker">Productos</span><h2>Casos que se convirtieron en producto</h2></div>
+      <div class="grid-2">
+        <a class="card reveal" href="rendify.html">
+          <div class="mini-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8M12 17.5v-11"/></svg></div>
+          <h3>Rendify</h3>
+          <p>Rendición de gastos con flujos de aprobación por niveles. Ya la usan empresas en Chile.</p>
+          <span class="link-arrow">Conocer Rendify →</span>
+        </a>
+        <a class="card reveal" href="gestion.html">
+          <div class="mini-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
+          <h3>Gestión para pymes</h3>
+          <p>Pedidos, stock, ventas y utilidades reales en un panel, con app en el celular y tienda online conectada.</p>
+          <span class="link-arrow">Ver el sistema →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt">
+    <div class="wrap cta-band reveal">
+      <h2>¿Tienes un proceso que le quita horas a tu equipo?</h2>
+      <p>Cuéntamelo y te digo cómo lo resolvería, sin costo. Respondo en menos de 24 horas.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary btn-lg" href="https://wa.me/56992259960?text=Hola%20Tom%C3%A1s%2C%20quiero%20agendar%20un%20diagn%C3%B3stico%20gratis%20para%20mi%20empresa." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2z"/></svg>Escríbeme por WhatsApp</a>
+        <a class="btn btn-ghost btn-lg" href="contacto.html">Otras formas de contacto</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <span>© <span id="year">2026</span> CaveDevz · Herramientas a medida para empresas en Chile</span>
+    <nav aria-label="Pie de página">
+      <a href="soluciones.html">Soluciones</a>
+      <a href="casos.html">Casos</a>
+      <a href="rendify.html">Rendify</a>
+      <a href="gestion.html">Gestión para pymes</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/56992259960?text=Hola%20Tom%C3%A1s%2C%20quiero%20agendar%20un%20diagn%C3%B3stico%20gratis%20para%20mi%20empresa." target="_blank" rel="noopener" aria-label="Escríbeme por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2z"/></svg></a>
+
+<script src="js/site.js"></script>
+</body>
+</html>

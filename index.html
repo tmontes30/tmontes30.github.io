@@ -4,18 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>CaveDevz — Herramientas, paneles y automatización a medida para empresas en Chile</title>
-<meta name="description" content="Convierto lo que tu equipo hace a mano en herramientas simples: paneles de visibilidad, alertas automáticas, sistemas de gestión y tiendas online a medida para equipos de operaciones y pymes en Chile.">
+<meta name="description" content="Convierto lo que tu equipo hace a mano en herramientas simples: paneles, alertas automáticas, sistemas de gestión y tiendas online a medida para equipos de operaciones y pymes en Chile.">
 <link rel="canonical" href="https://cavedevz.com/">
 <meta name="theme-color" content="#0b0c10">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CL">
 <meta property="og:site_name" content="CaveDevz">
 <meta property="og:url" content="https://cavedevz.com/">
-<meta property="og:title" content="CaveDevz — Herramientas a medida para empresas">
-<meta property="og:description" content="Paneles, alertas y sistemas a medida para equipos de operaciones y pymes en Chile. Diagnóstico gratis y precio cerrado.">
+<meta property="og:title" content="CaveDevz — Herramientas, paneles y automatización a medida para empresas en Chile">
+<meta property="og:description" content="Convierto lo que tu equipo hace a mano en herramientas simples: paneles, alertas automáticas, sistemas de gestión y tiendas online a medida para equipos de operaciones y pymes en Chile.">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="CaveDevz — Herramientas a medida para empresas">
-<meta name="twitter:description" content="Paneles, alertas y sistemas a medida para equipos de operaciones y pymes en Chile.">
+<meta name="twitter:title" content="CaveDevz — Herramientas, paneles y automatización a medida para empresas en Chile">
+<meta name="twitter:description" content="Convierto lo que tu equipo hace a mano en herramientas simples: paneles, alertas automáticas, sistemas de gestión y tiendas online a medida para equipos de operaciones y pymes en Chile.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,7 +38,7 @@
   "makesOffer": [
     { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Paneles de visibilidad y herramientas internas para equipos de operaciones" } },
     { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Alertas y automatización de procesos" } },
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tienda online con sistema de gestión de stock y ventas para pymes" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sistema de gestión y tienda online para pymes" } },
     { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "Rendify", "applicationCategory": "BusinessApplication", "description": "Rendición de gastos con flujos de aprobación por niveles." } }
   ]
 }
@@ -46,11 +46,9 @@
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
-<div class="sent-toast" id="sentToast" role="status" hidden>¡Gracias! Recibí tu mensaje y te respondo en menos de 24 horas.</div>
-
 <header class="nav" id="nav">
   <div class="wrap">
-    <a href="#top" class="logo" aria-label="CaveDevz, inicio">
+    <a href="index.html" class="logo" aria-label="CaveDevz, inicio">
       <svg viewBox="0 0 64 64" aria-hidden="true">
         <defs><linearGradient id="navGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#7c5cff"/><stop offset="100%" stop-color="#22d3ee"/></linearGradient></defs>
         <path d="M22 20 L12 32 L22 44" stroke="url(#navGrad)" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
@@ -60,13 +58,14 @@
       <span>Cave<em>Devz</em></span>
     </a>
     <nav class="nav-links" aria-label="Principal">
-      <a href="#soluciones">Soluciones</a>
-      <a href="#casos">Casos</a>
-      <a href="#rendify">Rendify</a>
-      <a href="#proceso">Cómo trabajo</a>
-      <a href="#sobre-mi">Sobre mí</a>
+      <a href="soluciones.html">Soluciones</a>
+      <a href="casos.html">Casos</a>
+      <a href="rendify.html">Rendify</a>
+      <a href="gestion.html">Gestión para pymes</a>
+      <a href="como-trabajo.html">Cómo trabajo</a>
+      <a href="sobre-mi.html">Sobre mí</a>
     </nav>
-    <a class="btn btn-primary nav-cta" href="#contacto"><span class="long">Agenda un diagnóstico</span><span class="short">Diagnóstico</span></a>
+    <a class="btn btn-primary nav-cta" href="contacto.html"><span class="long">Agenda un diagnóstico</span><span class="short">Diagnóstico</span></a>
     <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
@@ -74,7 +73,7 @@
 </header>
 
 <main id="main">
-  <!-- HERO -->
+  <div class="sent-toast" id="sentToast" role="status" hidden>¡Gracias! Recibí tu mensaje y te respondo en menos de 24 horas.</div>
   <section class="hero" id="top">
     <div class="wrap">
       <div>
@@ -82,19 +81,15 @@
         <h1>Convierto lo que tu equipo hace a mano en <em>herramientas simples.</em></h1>
         <p class="lead">Paneles, alertas y sistemas a medida para equipos de operaciones y pymes en Chile. Tú me cuentas el problema y yo lo convierto en una herramienta fácil de usar.</p>
         <div class="cta-row">
-          <a class="btn btn-primary btn-lg" href="https://wa.me/56992259960?text=Hola%20Tom%C3%A1s%2C%20quiero%20agendar%20un%20diagn%C3%B3stico%20gratis%20para%20mi%20empresa." target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2z"/></svg>
-            Agenda un diagnóstico gratis
-          </a>
-          <a class="btn btn-ghost btn-lg" href="#casos">Ver casos reales</a>
+          <a class="btn btn-primary btn-lg" href="https://wa.me/56992259960?text=Hola%20Tom%C3%A1s%2C%20quiero%20agendar%20un%20diagn%C3%B3stico%20gratis%20para%20mi%20empresa." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2z"/></svg>Agenda un diagnóstico gratis</a>
+          <a class="btn btn-ghost btn-lg" href="casos.html">Ver casos reales</a>
         </div>
         <div class="trust">
-          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Diagnóstico gratis</span>
-          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Precio cerrado antes de empezar</span>
-          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Respuesta en menos de 24 h</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Diagnóstico gratis</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Precio cerrado antes de empezar</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Respuesta en menos de 24 h</span>
         </div>
       </div>
-
       <div class="mock" aria-hidden="true">
         <div class="panel">
           <div class="panel-top"><span class="panel-title">Retiros de hoy</span><span class="live">En vivo</span></div>
@@ -109,30 +104,28 @@
           <div class="row"><span>Ruta Poniente · 02</span><div class="bar"><i style="width:31%"></i></div><span class="tag bad">Atrasada</span></div>
         </div>
         <div class="toast">
-          <div class="toast-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></div>
+          <div class="toast-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></div>
           <div><b>10:00 · Reporte de atrasos enviado</b><span>KPIs del día y top 10 en riesgo, directo en Teams.</span></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- PAINS -->
   <section class="block alt">
     <div class="wrap">
       <div class="sec-head reveal"><span class="kicker">El problema</span><h2>¿Te suena alguno de estos?</h2></div>
       <div class="pains">
-        <div class="pain reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg><p>Alguien arma el mismo reporte en Excel todas las mañanas.</p></div>
-        <div class="pain reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62L18.3 9.38a1 1 0 0 0-.78-.38H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg><p>No sabes en tiempo real dónde van tus despachos o retiros.</p></div>
-        <div class="pain reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><p>Te enteras de los atrasos cuando el cliente ya reclamó.</p></div>
-        <div class="pain reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg><p>El stock y las ventas viven en planillas que nadie actualiza.</p></div>
-        <div class="pain reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><p>Revisas productos o pedidos uno por uno, a mano.</p></div>
-        <div class="pain reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8M12 17.5v-11"/></svg><p>Las rendiciones de gastos se pierden entre correos, fotos y firmas.</p></div>
+        <div class="pain reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg><p>Alguien arma el mismo reporte en Excel todas las mañanas.</p></div>
+        <div class="pain reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62L18.3 9.38a1 1 0 0 0-.78-.38H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg><p>No sabes en tiempo real dónde van tus despachos o retiros.</p></div>
+        <div class="pain reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><p>Te enteras de los atrasos cuando el cliente ya reclamó.</p></div>
+        <div class="pain reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg><p>El stock y las ventas viven en planillas que nadie actualiza.</p></div>
+        <div class="pain reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><p>Revisas productos o pedidos uno por uno, a mano.</p></div>
+        <div class="pain reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8M12 17.5v-11"/></svg><p>Las rendiciones de gastos se pierden entre correos, fotos y firmas.</p></div>
       </div>
     </div>
   </section>
 
-  <!-- SOLUTIONS -->
-  <section class="block" id="soluciones">
+  <section class="block">
     <div class="wrap">
       <div class="sec-head reveal"><span class="kicker">Soluciones</span><h2>Dos formas de trabajar juntos</h2><p>Parto de tu proceso real, no de un software genérico que tu equipo tenga que adaptar.</p></div>
       <div class="lines">
@@ -140,234 +133,85 @@
           <span class="mono">Línea 1</span>
           <h3>Para equipos de operaciones</h3>
           <p>Paneles, alertas y herramientas internas que reemplazan planillas y tareas repetitivas.</p>
-          <ul class="checks">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Paneles en vivo de rutas, pedidos o indicadores</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Alertas automáticas a Teams o por correo</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Robots que revisan cientos de productos por ti</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Flujos de aprobación, como la rendición de gastos</li>
-          </ul>
-          <div class="line-foot"><span><b>Casos:</b> rutas · alertas · excepciones · Rendify</span><a class="link-arrow" href="#casos">Ver casos →</a></div>
+          <ul class="checks"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Paneles en vivo de rutas, pedidos o indicadores</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Alertas automáticas a Teams o por correo</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Robots que revisan cientos de productos por ti</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Flujos de aprobación, como la rendición de gastos</li></ul>
+          <div class="line-foot"><span><b>Casos:</b> rutas · alertas · excepciones · Rendify</span><a class="link-arrow" href="soluciones.html#operaciones">Ver más →</a></div>
         </article>
         <article class="line reveal">
           <span class="mono">Línea 2</span>
           <h3>Para pymes que venden</h3>
-          <p>Tu tienda online y tu sistema de gestión en uno, con una app en tu celular.</p>
-          <ul class="checks">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Tienda online con pagos por Mercado Pago</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Stock por talla, color o modelo, al día solo</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Ventas y utilidades reales, con costos y comisiones</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>App en el celular con aviso de cada venta</li>
-          </ul>
-          <div class="line-foot"><span><b>Caso:</b> The White Hilux</span><a class="link-arrow" href="#twh">Ver el caso →</a></div>
+          <p>Un sistema de gestión con tu tienda online conectada y una app en tu celular.</p>
+          <ul class="checks"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Pedidos, stock, ventas y utilidades en un solo panel</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Utilidades reales, con costos, envíos y comisiones</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Tienda online con pagos por Mercado Pago</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>App en el celular con aviso de cada venta</li></ul>
+          <div class="line-foot"><span><b>Producto:</b> Gestión para pymes</span><a class="link-arrow" href="gestion.html">Ver el sistema →</a></div>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- CASES -->
-  <section class="block alt" id="casos">
+  <section class="block alt">
     <div class="wrap">
-      <div class="sec-head reveal"><span class="kicker">Casos reales</span><h2>Herramientas que hoy usan equipos de verdad</h2><p>Proyectos hechos para la operación de un retailer líder en Chile. Por confidencialidad no muestro su nombre ni sus datos: las imágenes son recreaciones con datos de ejemplo.</p></div>
-
-      <div class="case reveal">
-        <div>
-          <div class="chips"><span class="chip">Retail</span><span class="chip">Logística</span><span class="chip">Panel en vivo</span></div>
-          <h3>Visibilidad en vivo de las rutas de retiro</h3>
-          <div class="psr">
-            <div><b>Problema</b><p>Las jefaturas no podían ver durante el día qué retiros iban cumplidos, atrasados o con menos cajas de las planificadas.</p></div>
-            <div><b>Solución</b><p>Un panel que lee las rutas del sistema de ruteo y muestra el avance por camión y por vendedor. Se actualiza solo cada hora, con los datos cifrados y acceso con usuario y clave.</p></div>
-            <div class="res"><b>Resultado</b><p>Se usa todos los días para seguir la operación, sin armar reportes a mano.</p></div>
-          </div>
-        </div>
-        <div>
-          <div class="panel" aria-hidden="true">
-            <div class="panel-top"><span class="panel-title">Avance por vendedor</span><span class="mono" style="color:var(--faint)">Actualizado 11:00</span></div>
-            <div class="row"><span>Vendedor A</span><div class="bar"><i style="width:100%"></i></div><span class="tag ok">Retirado</span></div>
-            <div class="row"><span>Vendedor B</span><div class="bar"><i style="width:100%"></i></div><span class="tag ok">Retirado</span></div>
-            <div class="row"><span>Vendedor C</span><div class="bar"><i style="width:60%"></i></div><span class="tag warn">12 de 20 cajas</span></div>
-            <div class="row"><span>Vendedor D</span><div class="bar"><i style="width:4%"></i></div><span class="tag bad">Sin visita</span></div>
-            <div class="row"><span>Vendedor E</span><div class="bar"><i style="width:40%"></i></div><span class="tag info">En camino</span></div>
-          </div>
-          <p class="sample">Recreación con datos de ejemplo</p>
-        </div>
+      <div class="sec-head reveal"><span class="kicker">Casos reales</span><h2>Herramientas que hoy se usan todos los días</h2></div>
+      <div class="grid-2">
+        <a class="card reveal" href="casos.html#rutas">
+          <div class="mini-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62L18.3 9.38a1 1 0 0 0-.78-.38H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg></div>
+          <h3>Panel de rutas en vivo</h3>
+          <p>El avance de cada retiro por camión y por vendedor, actualizado solo cada hora.</p>
+          <p class="mini-result"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Se usa a diario para seguir la operación.</p>
+        </a>
+        <a class="card reveal" href="casos.html#alertas">
+          <div class="mini-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></div>
+          <h3>Alertas automáticas de atrasos</h3>
+          <p>Un robot arma el reporte de atrasos y lo deja en Teams a las 10:00.</p>
+          <p class="mini-result"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>El reporte llega solo, todos los días.</p>
+        </a>
+        <a class="card reveal" href="casos.html#excepciones">
+          <div class="mini-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 7h14"/><path d="m5 7-3 7a3 3 0 0 0 6 0Z"/><path d="m19 7-3 7a3 3 0 0 0 6 0Z"/></svg></div>
+          <h3>Torre de control de excepciones</h3>
+          <p>Reglas claras para decidir, orden por orden, si la falla fue del transporte o del vendedor.</p>
+          <p class="mini-result"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Cada decisión queda explicada.</p>
+        </a>
+        <a class="card reveal" href="casos.html#robots">
+          <div class="mini-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
+          <h3>Robots de revisión en lote</h3>
+          <p>Revisan cientos de productos por comuna: publicación, fecha y costo de entrega.</p>
+          <p class="mini-result"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>La revisión manual ahora corre sola.</p>
+        </a>
       </div>
+      <div class="more reveal"><a class="btn btn-ghost" href="casos.html">Ver todos los casos</a></div>
+    </div>
+  </section>
 
-      <div class="mini-cases">
-        <article class="mini reveal">
-          <div class="mini-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></div>
-          <h4>Alertas automáticas de atrasos</h4>
-          <p>Cada mañana, un robot arma el reporte de atrasos y lo deja en Teams antes de que el equipo empiece.</p>
-          <details>
-            <summary>Ver detalle</summary>
-            <div class="psr">
-              <div><b>Problema</b><p>Revisar a diario un panel, descargar tablas y armar a mano el resumen de qué vendedores venían atrasados.</p></div>
-              <div><b>Solución</b><p>Un bot que todos los días a las 10:00 descarga los datos, arma un Excel con todos los vendedores y manda a Teams los KPIs del día y el top 10 en riesgo.</p></div>
-            </div>
-          </details>
-          <p class="mini-result"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>El reporte llega solo, todos los días a la misma hora.</p>
+  <section class="block">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="kicker">Productos</span><h2>Listos para implementar en tu empresa</h2></div>
+      <div class="grid-2">
+        <article class="product reveal">
+          <span class="badge" style="align-self:flex-start;margin:0">Rendify</span>
+          <h3>Rendición de gastos sin papeles ni correos</h3>
+          <p>Tu equipo rinde con una foto de la boleta y la rendición avanza sola por los niveles de aprobación que definas. Ya la usan empresas en Chile.</p>
+          <a class="link-arrow" href="rendify.html">Conocer Rendify →</a>
         </article>
-        <article class="mini reveal">
-          <div class="mini-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18"/><rect x="3" y="3" width="18" height="18" rx="2"/></svg></div>
-          <h4>Torre de control de excepciones</h4>
-          <p>Reglas claras para decidir, orden por orden, si una falla fue del transporte o del vendedor.</p>
-          <details>
-            <summary>Ver detalle</summary>
-            <div class="psr">
-              <div><b>Problema</b><p>Las órdenes no retiradas a tiempo se excepcionaban sin un criterio común, y era difícil explicar cada decisión.</p></div>
-              <div><b>Solución</b><p>Un motor de reglas que cruza visitas, horarios y recepción de cada bulto, con un panel para revisar cada orden y un documento de reglas para el equipo.</p></div>
-            </div>
-          </details>
-          <p class="mini-result"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Cada decisión queda explicada y se puede revisar.</p>
-        </article>
-        <article class="mini reveal">
-          <div class="mini-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
-          <h4>Robots de revisión en lote</h4>
-          <p>Revisan cientos de productos por comuna: si están publicados y qué fecha y costo de entrega ve el cliente.</p>
-          <details>
-            <summary>Ver detalle</summary>
-            <div class="psr">
-              <div><b>Problema</b><p>Revisar producto por producto y comuna por comuna, a mano, si cada uno estaba publicado y con qué promesa de entrega.</p></div>
-              <div><b>Solución</b><p>Robots que hacen la búsqueda como lo haría un cliente y entregan un reporte con historial y exportación a Excel.</p></div>
-            </div>
-          </details>
-          <p class="mini-result"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Lo que era revisión manual ahora corre solo.</p>
+        <article class="product reveal">
+          <span class="badge" style="align-self:flex-start;margin:0">Gestión para pymes</span>
+          <h3>Tu negocio en un panel y en tu celular</h3>
+          <p>Pedidos, stock, ventas, utilidades reales, compras a proveedores y clientes, conectado a tu tienda online y con aviso de cada venta en el teléfono.</p>
+          <a class="link-arrow" href="gestion.html">Ver el sistema →</a>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- RENDIFY -->
-  <section class="block" id="rendify">
-    <div class="wrap feature">
-      <div class="feature-copy reveal">
-        <span class="badge">Producto · Para empresas</span>
-        <h2>Rendify: rendición de gastos sin papeles ni correos</h2>
-        <p class="lead">Tu equipo rinde con una foto de la boleta y la rendición avanza sola por las aprobaciones que definas. Ya la usan empresas en Chile.</p>
-        <ol class="steps">
-          <li><b>Rindes con foto de la boleta</b><span>Una sola pantalla, o carga masiva desde Excel.</span></li>
-          <li><b>Aprueba tu jefatura</b><span>O la rechaza con un comentario para corregirla.</span></li>
-          <li><b>Aprueba finanzas</b><span>Solo si el monto supera el mínimo que definas.</span></li>
-          <li><b>Pagada</b><span>Todo queda con historial, sin que nadie lo pueda alterar.</span></li>
-        </ol>
-        <ul class="feat-grid">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Flujos de aprobación por niveles y montos</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Áreas, categorías y monedas propias</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Nadie aprueba su propia rendición</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Cada empresa ve solo lo suyo</li>
-        </ul>
-        <a class="btn btn-primary" href="https://wa.me/56992259960?text=Hola%20Tom%C3%A1s%2C%20quiero%20saber%20m%C3%A1s%20de%20Rendify%20para%20mi%20empresa." target="_blank" rel="noopener">Quiero Rendify para mi empresa</a>
-      </div>
-      <div class="reveal">
-        <div class="rf" aria-hidden="true">
-          <div class="rf-top">
-            <svg viewBox="0 0 32 32"><defs><linearGradient id="rfg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b84ff"/><stop offset="1" stop-color="#2a4fd6"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#rfg)"/><path d="M9 10h14M9 16h14M9 22h8" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
-            Rendify <small>Empresa Ejemplo</small>
-          </div>
-          <div class="rf-body">
-            <div class="rf-card">
-              <div class="rf-head">
-                <div><b>Visita a clientes · Concepción</b><div class="rf-sub">Camila Rojas · Área Comercial</div></div>
-                <span class="amt">$184.300</span>
-              </div>
-              <div class="rf-items">
-                <div class="rf-item"><span><i>PA</i>Pasaje aéreo</span><span>$96.500</span></div>
-                <div class="rf-item"><span><i>HO</i>Hotel, 1 noche</span><span>$62.000</span></div>
-                <div class="rf-item"><span><i>AL</i>Almuerzo con cliente</span><span>$25.800</span></div>
-              </div>
-            </div>
-            <div class="rf-card rf-flow">
-              <div class="rf-step done"><span class="rf-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Enviada a aprobación<small>Lun 09:12</small></div>
-              <div class="rf-step done"><span class="rf-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Aprobó jefatura<small>Lun 11:40</small></div>
-              <div class="rf-step now"><span class="rf-dot">3</span>Aprobación de finanzas<small>Pendiente</small></div>
-              <div class="rf-step"><span class="rf-dot">4</span>Pagada<small>—</small></div>
-            </div>
-          </div>
-        </div>
-        <p class="sample">Recreación con datos de ejemplo</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- THE WHITE HILUX -->
-  <section class="block alt" id="twh">
-    <div class="wrap feature reverse">
-      <div class="feature-copy reveal">
-        <span class="badge">Caso · Pyme que vende</span>
-        <h2>The White Hilux: tienda online, sistema de gestión y app en el celular</h2>
-        <p class="lead">Para esta marca chilena de ropa off road construí la tienda online y todo el sistema para operarla: desde que alguien compra hasta saber cuánto se ganó.</p>
-        <ul class="feat-grid">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Pago con Mercado Pago y seguimiento del pedido</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Stock por talla, color y diseño, que se descuenta al pagar</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Utilidades reales: costo, envío y comisión de cada venta</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Compras a proveedores y recuperación de la inversión</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Visitas, embudo de compra y recordatorio de carritos abandonados</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>App en el iPhone: aviso de cada venta y venta manual en segundos</li>
-        </ul>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="https://wa.me/56992259960?text=Hola%20Tom%C3%A1s%2C%20tengo%20una%20pyme%20y%20quiero%20una%20tienda%20online%20con%20sistema%20de%20gesti%C3%B3n." target="_blank" rel="noopener">Quiero algo así para mi pyme</a>
-          <a class="btn btn-ghost" href="https://thewhitehilux.cavedevz.com" target="_blank" rel="noopener">Ver la tienda en vivo ↗</a>
-        </div>
-      </div>
-      <div class="reveal">
-        <div class="phone-stage" aria-hidden="true">
-          <div class="push"><span class="push-ico">TWH</span><div><b>Nueva venta · $34.990</b><span>Polerón negro talla L · Pagado</span></div></div>
-          <div class="phone">
-            <div class="phone-screen">
-              <div class="ph-status"><span>9:41</span><span>●●● ▮</span></div>
-              <div class="ph-head"><b>Ventas</b><span class="twh-mark">TWH</span></div>
-              <div class="ph-body">
-                <div class="ph-kpis">
-                  <div class="ph-kpi"><small>Ventas del mes</small><b>$1.245.600</b></div>
-                  <div class="ph-kpi"><small>Pedidos</small><b>48</b></div>
-                  <div class="ph-kpi"><small>Ticket promedio</small><b>$25.950</b></div>
-                  <div class="ph-kpi"><small>Utilidad</small><b>$512.300</b></div>
-                </div>
-                <div class="ph-chart"><small>Ventas por día</small>
-                  <div class="ph-bars"><i style="height:35%"></i><i style="height:55%"></i><i style="height:40%"></i><i style="height:70%"></i><i style="height:50%"></i><i class="hi" style="height:92%"></i><i style="height:62%"></i></div>
-                </div>
-                <div class="ph-list">
-                  <div class="ph-li"><span>Polera Escudo · M</span><em>Pagado</em></div>
-                  <div class="ph-li"><span>Jockey Race Dept.</span><em>Pagado</em></div>
-                  <div class="ph-li"><span>Sticker TWH</span><em>Pagado</em></div>
-                </div>
-              </div>
-              <div class="ph-nav"><span>Pedidos</span><span class="on">Ventas</span><span><span class="ph-plus">+</span></span><span>Productos</span><span>Más</span></div>
-            </div>
-          </div>
-        </div>
-        <p class="sample" style="text-align:center">Recreación con datos de ejemplo</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROCESS -->
-  <section class="block" id="proceso">
+  <section class="block alt">
     <div class="wrap">
       <div class="sec-head reveal"><span class="kicker">Cómo trabajo</span><h2>Simple y sin sorpresas</h2></div>
       <div class="process">
-        <div class="proc reveal"><span class="num">01</span><h3>Diagnóstico gratis</h3><p>Conversamos tu proceso en una llamada corta y te digo cómo lo resolvería. Sin costo ni compromiso.</p></div>
-        <div class="proc reveal"><span class="num">02</span><h3>Propuesta con precio cerrado</h3><p>Antes de empezar sabes exactamente qué vas a recibir, cuánto cuesta y en cuánto tiempo.</p></div>
-        <div class="proc reveal"><span class="num">03</span><h3>Implementación y mantención</h3><p>Lo dejo funcionando con tu equipo y, si quieres, sigo a cargo del soporte y los ajustes cada mes.</p></div>
+        <div class="proc reveal"><span class="num">01</span><h3>Diagnóstico gratis</h3><p>Conversamos tu proceso en una llamada corta y te digo cómo lo resolvería.</p></div>
+        <div class="proc reveal"><span class="num">02</span><h3>Precio cerrado</h3><p>Antes de empezar sabes qué vas a recibir, cuánto cuesta y en cuánto tiempo.</p></div>
+        <div class="proc reveal"><span class="num">03</span><h3>Implementación</h3><p>Lo dejo funcionando con tu equipo y, si quieres, sigo a cargo de la mantención.</p></div>
       </div>
+      <div class="more reveal"><a class="link-arrow" href="como-trabajo.html">Ver cómo trabajo y preguntas frecuentes →</a></div>
     </div>
   </section>
 
-  <!-- ABOUT -->
-  <section class="block alt" id="sobre-mi">
-    <div class="wrap">
-      <div class="about reveal">
-        <img src="assets/tomas-montes.png" alt="Tomás Montes" width="150" height="150" loading="lazy">
-        <div>
-          <h2>Entiendo tu negocio porque lo he vivido</h2>
-          <p>Soy Tomás Montes, Ingeniero Civil Industrial. Trabajo en operaciones de retail y e-commerce: planificación comercial, logística y marketplace. Antes fui cofundador de un taller de bicicletas durante casi ocho años.</p>
-          <p>Por eso parto entendiendo cómo funciona tu operación, y después la programo. No vendo software genérico: construyo la herramienta que tu equipo necesita.</p>
-          <a class="link-arrow" href="https://www.linkedin.com/in/tomas-montesa/" target="_blank" rel="noopener">Ver mi LinkedIn ↗</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FREE APPS -->
   <section class="block" style="padding-block: clamp(44px, 5vw, 64px)">
     <div class="wrap apps reveal">
       <div>
@@ -384,45 +228,14 @@
     </div>
   </section>
 
-  <!-- CONTACT -->
-  <section class="block alt" id="contacto">
-    <div class="wrap contact">
-      <div class="reveal">
-        <span class="kicker">Contacto</span>
-        <h2>¿Tienes un proceso que le quita horas a tu equipo?</h2>
-        <p class="lead">Cuéntamelo y te digo cómo lo resolvería, sin costo. Respondo en menos de 24 horas.</p>
-        <a class="btn btn-primary btn-lg" href="https://wa.me/56992259960?text=Hola%20Tom%C3%A1s%2C%20quiero%20agendar%20un%20diagn%C3%B3stico%20gratis%20para%20mi%20empresa." target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2z"/></svg>
-          Escríbeme por WhatsApp
-        </a>
-        <div class="channels">
-          <a class="channel" href="mailto:tmontes30@gmail.com?subject=Diagn%C3%B3stico%20CaveDevz">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
-            <div><small>Email</small><b>tmontes30@gmail.com</b></div>
-          </a>
-          <a class="channel" href="https://www.linkedin.com/in/tomas-montesa/" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-            <div><small>LinkedIn</small><b>Tomás Montes</b></div>
-          </a>
-        </div>
+  <section class="block alt">
+    <div class="wrap cta-band reveal">
+      <h2>¿Tienes un proceso que le quita horas a tu equipo?</h2>
+      <p>Cuéntamelo y te digo cómo lo resolvería, sin costo. Respondo en menos de 24 horas.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary btn-lg" href="https://wa.me/56992259960?text=Hola%20Tom%C3%A1s%2C%20quiero%20agendar%20un%20diagn%C3%B3stico%20gratis%20para%20mi%20empresa." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2z"/></svg>Escríbeme por WhatsApp</a>
+        <a class="btn btn-ghost btn-lg" href="contacto.html">Otras formas de contacto</a>
       </div>
-
-      <form id="contactForm" class="form reveal" action="https://formsubmit.co/tmontes30@gmail.com" method="POST">
-        <h3>O déjame tus datos y te contacto</h3>
-        <input type="hidden" name="_subject" value="Diagnóstico CaveDevz">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_next" value="https://cavedevz.com/?enviado=1">
-        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-        <div class="row2">
-          <label class="field"><span>Nombre</span><input type="text" name="Nombre" autocomplete="name" required></label>
-          <label class="field"><span>Empresa</span><input type="text" name="Empresa" autocomplete="organization"></label>
-        </div>
-        <label class="field"><span>Email</span><input type="email" name="_replyto" autocomplete="email" required></label>
-        <label class="field"><span>¿Qué te gustaría resolver?</span><textarea name="Mensaje" required placeholder="Ej: armamos a mano un reporte de despachos todos los días."></textarea></label>
-        <button type="submit" class="btn btn-primary btn-lg">Enviar</button>
-        <p class="form-note">Te respondo directo a tu correo.</p>
-      </form>
     </div>
   </section>
 </main>
@@ -431,16 +244,16 @@
   <div class="wrap">
     <span>© <span id="year">2026</span> CaveDevz · Herramientas a medida para empresas en Chile</span>
     <nav aria-label="Pie de página">
-      <a href="#soluciones">Soluciones</a>
-      <a href="#casos">Casos</a>
-      <a href="#contacto">Contacto</a>
+      <a href="soluciones.html">Soluciones</a>
+      <a href="casos.html">Casos</a>
+      <a href="rendify.html">Rendify</a>
+      <a href="gestion.html">Gestión para pymes</a>
+      <a href="contacto.html">Contacto</a>
     </nav>
   </div>
 </footer>
 
-<a class="wa-float" href="https://wa.me/56992259960?text=Hola%20Tom%C3%A1s%2C%20quiero%20agendar%20un%20diagn%C3%B3stico%20gratis%20para%20mi%20empresa." target="_blank" rel="noopener" aria-label="Escríbeme por WhatsApp">
-  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2z"/></svg>
-</a>
+<a class="wa-float" href="https://wa.me/56992259960?text=Hola%20Tom%C3%A1s%2C%20quiero%20agendar%20un%20diagn%C3%B3stico%20gratis%20para%20mi%20empresa." target="_blank" rel="noopener" aria-label="Escríbeme por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2z"/></svg></a>
 
 <script src="js/site.js"></script>
 </body>
