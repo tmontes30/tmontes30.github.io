@@ -94,7 +94,7 @@
             <input type="range" id="simHours" min="1" max="30" step="1" value="5" data-unit=" h">
           </div>
               <div class="sim-range">
-            <div class="sim-range-top"><label for="simCost">Sueldo aproximado por hora</label><output id="simCost-out" for="simCost">12000</output></div>
+            <div class="sim-range-top"><label for="simCost">Sueldo aproximado por hora (sumamos las cargas del empleador)</label><output id="simCost-out" for="simCost">12000</output></div>
             <input type="range" id="simCost" min="5000" max="60000" step="1000" value="12000" data-unit="$">
           </div>
             </div>
@@ -102,16 +102,17 @@
         </form>
 
         <aside class="sim-out" aria-live="polite">
-          <span class="sim-label">Hoy se van al año</span>
+          <span class="sim-label">Lo que pierdes hoy al año</span>
           <div class="sim-big"><b id="simHoursYear">780</b><span>horas</span></div>
           <div class="sim-money"><b id="simMoneyYear">$12.168.000</b><span>en tiempo de tu equipo</span></div>
+          <p class="sim-warn">Ojo: esto es lo que hoy te cuesta hacerlo a mano, <b>no el precio de la herramienta</b>.</p>
           <div class="sim-equiv" id="simEquiv">Es como tener a una persona dedicada 4,3 meses al año solo a esto.</div>
           <div class="sim-rec">
             <span class="sim-label">Lo que te propondría</span>
             <ul id="simTools"><li class="empty">Marca arriba lo que le quita tiempo a tu equipo.</li></ul>
           </div>
           <a class="btn btn-primary btn-lg" id="simCta" href="https://wa.me/56992259960?text=Hola%20Tom%C3%A1s%2C%20quiero%20agendar%20un%20diagn%C3%B3stico%20gratis%20para%20mi%20empresa." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2z"/></svg>Cotizar mi solución</a>
-          <p class="sim-note">Estimación con tus datos: 52 semanas al año y un 30% sobre el sueldo por cargas del empleador (imposiciones, seguros y vacaciones). En el diagnóstico gratis la afinamos con tu proceso real y te envío una propuesta con precio cerrado.</p>
+          <p class="sim-note">Es un aproximado de lo que pierdes al año solo en las tareas que marcaste. Escríbeme y vemos el plan que se ajusta a lo que necesitas.</p>
         </aside>
       </div>
     </div>
