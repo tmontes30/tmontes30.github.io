@@ -60,7 +60,7 @@
   // [data-count] counts up when shown, .flash[data-flash=n] pulses at step n. Loops while visible.
   var fmt = new Intl.NumberFormat('es-CL');
   function countUp(el) {
-    var to = +el.dataset.count, from = +(el.dataset.from || 0), dur = +(el.dataset.dur || 900), t0 = Date.now();
+    var to = +el.dataset.count, from = +(el.dataset.from || 0), dur = +(el.dataset.dur || 600), t0 = Date.now();
     function tick() {
       if (!el._counting) return;
       var k = Math.min(1, (Date.now() - t0) / dur), e = 1 - Math.pow(1 - k, 3);
@@ -84,19 +84,19 @@
   }
   var scenes = document.querySelectorAll('.scene');
   scenes.forEach(function (sc) {
-    var max = +sc.dataset.steps || 6, step = 0, timer = null, ms = +sc.dataset.ms || 950;
+    var max = +sc.dataset.steps || 6, step = 0, timer = null, ms = +sc.dataset.ms || 560;
     if (reduce || !('IntersectionObserver' in window)) { setStep(sc, max); return; }
     setStep(sc, 0);
     function next() {
-      if (step >= max) { timer = setTimeout(function () { step = 0; setStep(sc, 0); timer = setTimeout(next, 700); }, 3200); return; }
+      if (step >= max) { timer = setTimeout(function () { step = 0; setStep(sc, 0); timer = setTimeout(next, 350); }, 1900); return; }
       step++; setStep(sc, step); timer = setTimeout(next, ms);
     }
     new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
-        if (e.isIntersecting && !timer) { timer = setTimeout(next, 500); }
+        if (e.isIntersecting && !timer) { timer = setTimeout(next, 200); }
         else if (!e.isIntersecting && timer) { clearTimeout(timer); timer = null; }
       });
-    }, { threshold: 0.35 }).observe(sc);
+    }, { threshold: 0.2 }).observe(sc);
   });
 
   // Savings simulator (planes.html): hours and money spent today on manual work

@@ -627,3 +627,14 @@ a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
 .sim-note { color: var(--faint); font-size: .78rem; }
 @media (max-width: 880px) { .sim { grid-template-columns: 1fr; } .sim-out { position: static; } }
 @media (max-width: 600px) { .picks { grid-template-columns: 1fr; } .sim-step { padding: 16px; gap: 12px; } }
+
+/* Clickable pains */
+a.pain { transition: border-color .2s ease, transform .2s ease, background .2s ease; }
+a.pain:hover { border-color: var(--accent); background: var(--card-2); transform: translateY(-2px); }
+.pain p { display: flex; flex-direction: column; gap: 8px; }
+.pain-go { color: var(--accent); font-size: .84rem; font-weight: 600; }
+.module[id] { scroll-margin-top: 90px; }
+.module:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+/* Faster scenes */
+.scene [data-at] { transition-duration: .3s; }
+.scene .bar i[data-at] { transition: width .7s cubic-bezier(.2,.7,.2,1); }
