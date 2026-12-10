@@ -527,3 +527,63 @@ a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
 .duo .phone { right: 0; }
 .twh-mark { font-family: var(--mono); font-weight: 700; font-size: 0.72rem; letter-spacing: .04em; text-transform: uppercase; }
 @media (max-width: 600px) { .feature.stack .duo { padding-right: 0; } }
+
+/* ===== Animated scenes (short looping "videos" of each tool) ===== */
+.scene { position: relative; }
+.scene [data-at] { opacity: 0; transform: translateY(8px); transition: opacity .45s ease, transform .45s ease; }
+.scene [data-at].on { opacity: 1; transform: none; }
+.scene [data-until] { transition: opacity .35s ease; }
+.scene [data-until].off { opacity: 0; }
+.scene .bar i[data-at] { opacity: 1; transform: none; width: 0; transition: width 1.1s cubic-bezier(.2,.7,.2,1); }
+.scene .bar i[data-at].on { width: var(--w); }
+.scene .swap { display: inline-grid; justify-items: end; }
+.scene .swap > * { grid-area: 1 / 1; }
+.scene .flash.pulse, .scene .flash-row.pulse { animation: sc-flash 1.4s ease 2; }
+@keyframes sc-flash { 0%, 100% { box-shadow: 0 0 0 0 rgba(248,113,113,0); } 40% { box-shadow: 0 0 0 3px rgba(248,113,113,.55); } }
+.scene .row.flash-row, .scene tr.flash-row { border-radius: 8px; }
+.scene .stamp[data-at] { transform: scale(1.6); }
+.scene .stamp[data-at].on { transform: scale(1); transition: opacity .3s ease, transform .35s cubic-bezier(.3,1.6,.5,1); }
+.scene-cap {
+  margin-top: 14px; display: flex; gap: 10px; align-items: flex-start;
+  background: var(--accent-soft); border: 1px solid rgba(139,109,255,.35); color: var(--ink);
+  border-radius: 12px; padding: 11px 14px; font-size: 0.88rem; font-weight: 500;
+}
+.scene-cap svg { width: 18px; height: 18px; color: var(--accent); flex-shrink: 0; margin-top: 2px; }
+.teams-chan { font-size: .78rem; color: var(--faint); padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid #2f2f36; font-weight: 600; }
+.teams-clock { font-family: var(--mono); color: var(--faint); font-size: .8rem; position: absolute; top: 16px; right: 16px; }
+.teams { position: relative; }
+.rf-dot { position: relative; }
+.rf-dot > span { grid-area: 1/1; display: grid; place-items: center; }
+.rf-dot { display: grid; place-items: center; }
+.rf-ok { position: absolute; inset: -1.5px; border-radius: 50%; background: var(--rf-good, #5fd08f); color: #0b1020; display: grid; place-items: center; }
+.rf-step small { display: inline-grid; justify-items: end; }
+.rf-step small > span { grid-area: 1/1; }
+.ph-bars i.grow[data-at] { transform-origin: bottom; transform: scaleY(.2); opacity: 1; }
+.ph-bars i.grow[data-at].on { transform: scaleY(1); transition: transform .8s ease; }
+.phone-stage.scene { flex-direction: column; align-items: center; }
+.phone-stage .scene-cap { width: min(360px, 100%); }
+.push-ico svg { width: 16px; height: 16px; color: #111; }
+.scene .push[data-at] { transform: translate(-50%, -14px); }
+.scene .push[data-at].on { transform: translate(-50%, 0); }
+.scene .push[data-until].off { opacity: 0; }
+
+/* Pillars on casos */
+.pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.pillar { display: flex; gap: 14px; }
+.pillar .mini-ico { margin: 0; flex-shrink: 0; }
+.pillar h3 { font-size: 1.05rem; letter-spacing: -.02em; margin-bottom: 4px; }
+.pillar p { color: var(--muted); font-size: .9rem; }
+
+/* Prices */
+.price-tiers { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 18px 0 20px; }
+.price-tiers div { background: var(--bg-alt); border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
+.price-tiers small { display: block; color: var(--faint); font-size: .76rem; }
+.price-tiers b { font-size: clamp(1.05rem, .95rem + .4vw, 1.25rem); letter-spacing: -.02em; }
+.card.price .btn { margin-top: auto; align-self: flex-start; }
+.price-note { color: var(--faint); font-size: .86rem; margin-top: 20px; max-width: 760px; }
+
+@media (max-width: 880px) { .pillars { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) {
+  .scene [data-at], .scene .bar i[data-at], .scene .stamp[data-at] { transition: none; }
+  .scene .flash.pulse, .scene .flash-row.pulse { animation: none; }
+}

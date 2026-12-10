@@ -60,8 +60,7 @@
     <nav class="nav-links" aria-label="Principal">
       <a href="soluciones.html">Soluciones</a>
       <a href="casos.html">Casos</a>
-      <a href="rendify.html">Rendify</a>
-      <a href="gestion.html">Gestión para pymes</a>
+      <a href="planes.html">Planes</a>
       <a href="como-trabajo.html">Cómo trabajo</a>
       <a href="sobre-mi.html">Sobre mí</a>
     </nav>
@@ -90,24 +89,21 @@
           <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Respuesta en menos de 24 h</span>
         </div>
       </div>
-      <div class="mock" aria-hidden="true">
+      <div class="mock"><div class="scene" data-steps="7" aria-hidden="true">
         <div class="panel">
-          <div class="panel-top"><span class="panel-title">Retiros de hoy</span><span class="live">En vivo</span></div>
+          <div class="panel-top"><span class="panel-title">Retiros de hoy</span><span class="live">En vivo · 11:00</span></div>
           <div class="kpis">
-            <div class="kpi"><b>112/140</b><small>Retiros completados</small></div>
-            <div class="kpi"><b>9</b><small>Camiones en ruta</small></div>
-            <div class="kpi"><b>4</b><small>Atrasados</small></div>
+            <div class="kpi"><b><span data-count="112" data-at="1">0</span>/140</b><small>Retiros completados</small></div>
+            <div class="kpi"><b><span data-count="9" data-at="1">0</span></b><small>Camiones en ruta</small></div>
+            <div class="kpi flash" data-flash="4"><b><span data-count="4" data-at="4">0</span></b><small>Atrasados</small></div>
           </div>
-          <div class="row"><span>Ruta Norte · 01</span><div class="bar"><i style="width:92%"></i></div><span class="tag ok">A tiempo</span></div>
-          <div class="row"><span>Ruta Oriente · 03</span><div class="bar"><i style="width:74%"></i></div><span class="tag ok">A tiempo</span></div>
-          <div class="row"><span>Ruta Sur · 05</span><div class="bar"><i style="width:48%"></i></div><span class="tag warn">Retiró menos</span></div>
-          <div class="row"><span>Ruta Poniente · 02</span><div class="bar"><i style="width:31%"></i></div><span class="tag bad">Atrasada</span></div>
+          <div class="row"><span>Ruta Norte · 01</span><div class="bar"><i data-at="2" style="--w:92%"></i></div><span class="tag ok">A tiempo</span></div>
+          <div class="row"><span>Ruta Oriente · 03</span><div class="bar"><i data-at="2" style="--w:74%"></i></div><span class="tag ok">A tiempo</span></div>
+          <div class="row"><span>Ruta Sur · 05</span><div class="bar"><i data-at="3" style="--w:48%"></i></div><span class="swap"><span class="tag ok" data-until="5">A tiempo</span><span class="tag warn" data-at="5">Retiró menos</span></span></div>
+          <div class="row flash-row"><span>Ruta Poniente · 02</span><div class="bar"><i data-at="3" style="--w:31%"></i></div><span class="swap"><span class="tag ok" data-until="4">A tiempo</span><span class="tag bad" data-at="4">Atrasada</span></span></div>
         </div>
-        <div class="toast">
-          <div class="toast-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></div>
-          <div><b>10:00 · Reporte de atrasos enviado</b><span>KPIs del día y top 10 en riesgo, directo en Teams.</span></div>
-        </div>
-      </div>
+        <div class="scene-cap" data-at="6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg><span>El atraso se ve a media mañana, cuando todavía se puede reaccionar.</span></div>
+      </div></div>
     </div>
   </section>
 
@@ -208,7 +204,7 @@
         <div class="proc reveal"><span class="num">02</span><h3>Precio cerrado</h3><p>Antes de empezar sabes qué vas a recibir, cuánto cuesta y en cuánto tiempo.</p></div>
         <div class="proc reveal"><span class="num">03</span><h3>Implementación</h3><p>Lo dejo funcionando con tu equipo y, si quieres, sigo a cargo de la mantención.</p></div>
       </div>
-      <div class="more reveal"><a class="link-arrow" href="como-trabajo.html">Ver cómo trabajo y preguntas frecuentes →</a></div>
+      <div class="more reveal cta-row"><a class="btn btn-ghost" href="planes.html">Ver planes y precios</a><a class="link-arrow" href="como-trabajo.html" style="align-self:center">Cómo trabajo y preguntas frecuentes →</a></div>
     </div>
   </section>
 
@@ -246,8 +242,7 @@
     <nav aria-label="Pie de página">
       <a href="soluciones.html">Soluciones</a>
       <a href="casos.html">Casos</a>
-      <a href="rendify.html">Rendify</a>
-      <a href="gestion.html">Gestión para pymes</a>
+      <a href="planes.html">Planes</a>
       <a href="contacto.html">Contacto</a>
     </nav>
   </div>

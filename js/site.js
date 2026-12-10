@@ -55,4 +55,47 @@
     setTimeout(function () { toast.classList.remove('show'); }, 6000);
     history.replaceState({}, '', location.pathname + location.hash);
   }
+
+  // Animated scenes: [data-at=n] appears at step n, [data-until=n] fades at step n,
+  // [data-count] counts up when shown, .flash[data-flash=n] pulses at step n. Loops while visible.
+  var fmt = new Intl.NumberFormat('es-CL');
+  function countUp(el) {
+    var to = +el.dataset.count, from = +(el.dataset.from || 0), dur = +(el.dataset.dur || 900), t0 = Date.now();
+    function tick() {
+      if (!el._counting) return;
+      var k = Math.min(1, (Date.now() - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+      el.textContent = fmt.format(Math.round(from + (to - from) * e));
+      if (k < 1) setTimeout(tick, 33);
+    }
+    el._counting = true;
+    tick();
+  }
+  function setStep(sc, n) {
+    sc.querySelectorAll('[data-at]').forEach(function (el) {
+      var on = n >= +el.dataset.at;
+      el.classList.toggle('on', on);
+      if (el.dataset.count !== undefined) {
+        if (on && !el._done) { el._done = true; reduce ? (el.textContent = fmt.format(+el.dataset.count)) : countUp(el); }
+        if (!on) { el._done = false; el._counting = false; el.textContent = fmt.format(+(el.dataset.from || 0)); }
+      }
+    });
+    sc.querySelectorAll('[data-until]').forEach(function (el) { el.classList.toggle('off', n >= +el.dataset.until); });
+    sc.querySelectorAll('[data-flash]').forEach(function (el) { el.classList.toggle('pulse', n === +el.dataset.flash); });
+  }
+  var scenes = document.querySelectorAll('.scene');
+  scenes.forEach(function (sc) {
+    var max = +sc.dataset.steps || 6, step = 0, timer = null, ms = +sc.dataset.ms || 950;
+    if (reduce || !('IntersectionObserver' in window)) { setStep(sc, max); return; }
+    setStep(sc, 0);
+    function next() {
+      if (step >= max) { timer = setTimeout(function () { step = 0; setStep(sc, 0); timer = setTimeout(next, 700); }, 3200); return; }
+      step++; setStep(sc, step); timer = setTimeout(next, ms);
+    }
+    new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting && !timer) { timer = setTimeout(next, 500); }
+        else if (!e.isIntersecting && timer) { clearTimeout(timer); timer = null; }
+      });
+    }, { threshold: 0.35 }).observe(sc);
+  });
 })();

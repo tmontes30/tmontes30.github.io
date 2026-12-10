@@ -37,9 +37,8 @@
     </a>
     <nav class="nav-links" aria-label="Principal">
       <a href="soluciones.html">Soluciones</a>
-      <a href="casos.html">Casos</a>
-      <a href="rendify.html">Rendify</a>
-      <a href="gestion.html" aria-current="page">Gestión para pymes</a>
+      <a href="casos.html" aria-current="page">Casos</a>
+      <a href="planes.html">Planes</a>
       <a href="como-trabajo.html">Cómo trabajo</a>
       <a href="sobre-mi.html">Sobre mí</a>
     </nav>
@@ -138,31 +137,33 @@
         <p class="lead">El panel funciona como app en el iPhone, con todo lo del día a mano.</p>
         <ul class="feat-grid" style="grid-template-columns:1fr"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Aviso en el teléfono por cada venta pagada</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Alerta cada mañana con las entregas por vencer</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Venta manual en segundos (transferencia o efectivo)</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Pedidos, ventas y productos con una barra inferior simple</li></ul>
       </div>
-      <div class="reveal"><div class="phone-stage" aria-hidden="true">
-          <div class="push"><span class="push-ico">$</span><div><b>Nueva venta · $34.990</b><span>Polerón negro talla L · Pagado</span></div></div>
+      <div class="reveal"><div class="scene phone-stage" data-steps="8" aria-hidden="true">
+          <div class="push" data-at="1" data-until="4"><span class="push-ico">$</span><div><b>Nueva venta · $34.990</b><span>Polerón negro talla L · Pagado</span></div></div>
+          <div class="push" data-at="5"><span class="push-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62L18.3 9.38a1 1 0 0 0-.78-.38H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg></span><div><b>09:00 · 3 entregas vencen hoy</b><span>Revisa los pedidos por despachar</span></div></div>
           <div class="phone">
             <div class="phone-screen">
               <div class="ph-status"><span>9:41</span><span>●●● ▮</span></div>
               <div class="ph-head"><b>Ventas</b><span class="twh-mark">Tu marca</span></div>
               <div class="ph-body">
                 <div class="ph-kpis">
-                  <div class="ph-kpi"><small>Ventas del mes</small><b>$1.245.600</b></div>
-                  <div class="ph-kpi"><small>Pedidos</small><b>48</b></div>
+                  <div class="ph-kpi flash" data-flash="2"><small>Ventas del mes</small><b>$<span data-count="1245600" data-from="1210610" data-at="2">1.210.610</span></b></div>
+                  <div class="ph-kpi flash" data-flash="2"><small>Pedidos</small><b><span data-count="48" data-from="47" data-at="2">47</span></b></div>
                   <div class="ph-kpi"><small>Ticket promedio</small><b>$25.950</b></div>
                   <div class="ph-kpi"><small>Utilidad</small><b>$512.300</b></div>
                 </div>
                 <div class="ph-chart"><small>Ventas por día</small>
-                  <div class="ph-bars"><i style="height:35%"></i><i style="height:55%"></i><i style="height:40%"></i><i style="height:70%"></i><i style="height:50%"></i><i class="hi" style="height:92%"></i><i style="height:62%"></i></div>
+                  <div class="ph-bars"><i style="height:35%"></i><i style="height:55%"></i><i style="height:40%"></i><i style="height:70%"></i><i style="height:50%"></i><i class="hi grow" data-at="2" style="height:92%"></i><i style="height:62%"></i></div>
                 </div>
                 <div class="ph-list">
+                  <div class="ph-li" data-at="3"><span>Polerón negro · L</span><em>Pagado</em></div>
                   <div class="ph-li"><span>Polera negra · M</span><em>Pagado</em></div>
                   <div class="ph-li"><span>Jockey 5 paneles</span><em>Pagado</em></div>
-                  <div class="ph-li"><span>Sticker</span><em>Pagado</em></div>
                 </div>
               </div>
               <div class="ph-nav"><span>Pedidos</span><span class="on">Ventas</span><span><span class="ph-plus">+</span></span><span>Productos</span><span>Más</span></div>
             </div>
           </div>
+          <div class="scene-cap" data-at="7"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg><span>Cada venta al instante y, cada mañana, lo que hay que despachar.</span></div>
         </div></div>
     </div>
   </section>
@@ -198,8 +199,7 @@
     <nav aria-label="Pie de página">
       <a href="soluciones.html">Soluciones</a>
       <a href="casos.html">Casos</a>
-      <a href="rendify.html">Rendify</a>
-      <a href="gestion.html">Gestión para pymes</a>
+      <a href="planes.html">Planes</a>
       <a href="contacto.html">Contacto</a>
     </nav>
   </div>

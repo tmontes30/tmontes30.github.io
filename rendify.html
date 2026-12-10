@@ -37,9 +37,8 @@
     </a>
     <nav class="nav-links" aria-label="Principal">
       <a href="soluciones.html">Soluciones</a>
-      <a href="casos.html">Casos</a>
-      <a href="rendify.html" aria-current="page">Rendify</a>
-      <a href="gestion.html">Gestión para pymes</a>
+      <a href="casos.html" aria-current="page">Casos</a>
+      <a href="planes.html">Planes</a>
       <a href="como-trabajo.html">Cómo trabajo</a>
       <a href="sobre-mi.html">Sobre mí</a>
     </nav>
@@ -61,7 +60,8 @@
           <a class="btn btn-primary btn-lg" href="https://wa.me/56992259960?text=Hola%20Tom%C3%A1s%2C%20quiero%20saber%20m%C3%A1s%20de%20Rendify%20para%20mi%20empresa." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2z"/></svg>Quiero Rendify para mi empresa</a>
         </div>
       </div>
-      <div><div class="rf" aria-hidden="true">
+      <div><div class="scene" data-steps="7" aria-hidden="true">
+        <div class="rf">
           <div class="rf-top">
             <svg viewBox="0 0 32 32"><defs><linearGradient id="rfg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b84ff"/><stop offset="1" stop-color="#2a4fd6"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#rfg)"/><path d="M9 10h14M9 16h14M9 22h8" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
             Rendify <small>Empresa Ejemplo</small>
@@ -79,13 +79,15 @@
               </div>
             </div>
             <div class="rf-card rf-flow">
-              <div class="rf-step done"><span class="rf-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Enviada a aprobación<small>Lun 09:12</small></div>
-              <div class="rf-step done"><span class="rf-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Aprobó jefatura<small>Lun 11:40</small></div>
-              <div class="rf-step now"><span class="rf-dot">3</span>Aprobación de finanzas<small>Pendiente</small></div>
-              <div class="rf-step "><span class="rf-dot">4</span>Pagada<small>—</small></div>
+              <div class="rf-step"><span class="rf-dot"><span data-until="1">1</span><span class="rf-ok" data-at="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span></span>Enviada a aprobación<small><span data-until="1">Pendiente</span><span data-at="1">Lun 09:12</span></small></div>
+              <div class="rf-step"><span class="rf-dot"><span data-until="2">2</span><span class="rf-ok" data-at="2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span></span>Aprobó jefatura<small><span data-until="2">Pendiente</span><span data-at="2">Lun 11:40</span></small></div>
+              <div class="rf-step"><span class="rf-dot"><span data-until="3">3</span><span class="rf-ok" data-at="3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span></span>Aprobó finanzas<small><span data-until="3">Pendiente</span><span data-at="3">Mar 10:05</span></small></div>
+              <div class="rf-step"><span class="rf-dot"><span data-until="4">4</span><span class="rf-ok" data-at="4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span></span>Pagada<small><span data-until="4">Pendiente</span><span data-at="4">Mié 16:30</span></small></div>
             </div>
           </div>
-        </div></div>
+        </div>
+        <div class="scene-cap" data-at="5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8M12 17.5v-11"/></svg><span>Todos ven en qué paso va cada rendición, sin perseguir firmas por correo.</span></div>
+      </div></div>
     </div>
   </section>
 
@@ -130,8 +132,7 @@
     <nav aria-label="Pie de página">
       <a href="soluciones.html">Soluciones</a>
       <a href="casos.html">Casos</a>
-      <a href="rendify.html">Rendify</a>
-      <a href="gestion.html">Gestión para pymes</a>
+      <a href="planes.html">Planes</a>
       <a href="contacto.html">Contacto</a>
     </nav>
   </div>
