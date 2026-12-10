@@ -75,7 +75,7 @@
       var on = n >= +el.dataset.at;
       el.classList.toggle('on', on);
       if (el.dataset.count !== undefined) {
-        if (on && !el._done) { el._done = true; reduce ? (el.textContent = fmt.format(+el.dataset.count)) : countUp(el); }
+        if (on && !el._done) { el._done = true; countUp(el); }
         if (!on) { el._done = false; el._counting = false; el.textContent = fmt.format(+(el.dataset.from || 0)); }
       }
     });
@@ -85,7 +85,7 @@
   var scenes = document.querySelectorAll('.scene');
   scenes.forEach(function (sc) {
     var max = +sc.dataset.steps || 6, step = 0, timer = null, ms = +sc.dataset.ms || 560;
-    if (reduce || !('IntersectionObserver' in window)) { setStep(sc, max); return; }
+    if (!('IntersectionObserver' in window)) { setStep(sc, max); return; }
     setStep(sc, 0);
     function next() {
       if (step >= max) { timer = setTimeout(function () { step = 0; setStep(sc, 0); timer = setTimeout(next, 350); }, 1900); return; }
@@ -96,7 +96,7 @@
         if (e.isIntersecting && !timer) { timer = setTimeout(next, 200); }
         else if (!e.isIntersecting && timer) { clearTimeout(timer); timer = null; }
       });
-    }, { threshold: 0.2 }).observe(sc);
+    }, { threshold: 0, rootMargin: '0px 0px -40px 0px' }).observe(sc);
   });
 
   // Savings simulator (planes.html): hours and money spent today on manual work

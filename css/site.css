@@ -584,7 +584,9 @@ a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
 
 @media (max-width: 880px) { .pillars { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) {
-  .scene [data-at], .scene .bar i[data-at], .scene .stamp[data-at] { transition: none; }
+  /* Scenes still play (they are the content), but only with fades: no movement */
+  .scene [data-at], .scene [data-at].on, .scene .stamp[data-at], .scene .push[data-at] { transform: none !important; }
+  .scene .push[data-at] { transform: translateX(-50%) !important; }
   .scene .flash.pulse, .scene .flash-row.pulse { animation: none; }
 }
 
