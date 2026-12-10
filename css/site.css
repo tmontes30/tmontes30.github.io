@@ -707,3 +707,15 @@ a.pain:hover { border-color: var(--accent); background: var(--card-2); transform
 .photo-clip { width: 100%; height: 100%; border-radius: 50%; overflow: hidden; background: var(--bg); }
 .photo-clip img { width: 100%; height: 100%; object-fit: cover; border-radius: 0; transform: scale(1.22); }
 .app-logo { width: 48px; height: 48px; border-radius: 13px; display: block; box-shadow: 0 6px 16px rgba(0,0,0,.35); }
+
+/* Compact solutions (end of casos) */
+.sol-compact { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.sol-col { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: clamp(20px, 2.6vw, 26px); }
+.sol-col h3 { font-size: 1.1rem; letter-spacing: -.02em; margin-bottom: 12px; }
+.sol-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.sol-item { display: flex; gap: 12px; align-items: flex-start; padding: 9px 10px; border-radius: 10px; font-size: .92rem; color: var(--muted); scroll-margin-top: 100px; transition: background .2s ease; }
+.sol-item b { color: var(--ink); }
+.sol-ico { flex-shrink: 0; width: 30px; height: 30px; border-radius: 8px; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; }
+.sol-ico svg { width: 16px; height: 16px; }
+.sol-item:target { background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--accent); }
+@media (max-width: 880px) { .sol-compact { grid-template-columns: 1fr; } }
