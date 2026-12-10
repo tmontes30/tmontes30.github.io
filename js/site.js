@@ -71,6 +71,7 @@
     tick();
   }
   function setStep(sc, n) {
+    sc.style.setProperty('--step', n);
     sc.querySelectorAll('[data-at]').forEach(function (el) {
       var on = n >= +el.dataset.at;
       el.classList.toggle('on', on);
