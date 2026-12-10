@@ -103,7 +103,7 @@
   var sim = document.getElementById('simForm');
   if (sim) {
     var byId = function (id) { return document.getElementById(id); };
-    var WEEKS = 48, MONTH_HOURS = 180;
+    var WEEKS = 52, MONTH_HOURS = 180, EMPLOYER = 1.3;
     var updateSim = function () {
       var people = +byId('simPeople').value, hours = +byId('simHours').value, cost = +byId('simCost').value;
       byId('simPeople-out').textContent = people;
@@ -111,7 +111,7 @@
       byId('simCost-out').textContent = '$' + fmt.format(cost);
       var hoursYear = people * hours * WEEKS;
       byId('simHoursYear').textContent = fmt.format(hoursYear);
-      byId('simMoneyYear').textContent = '$' + fmt.format(hoursYear * cost);
+      byId('simMoneyYear').textContent = '$' + fmt.format(Math.round(hoursYear * cost * EMPLOYER));
       var months = hoursYear / MONTH_HOURS, equiv;
       if (months >= 24) equiv = 'Es como pagarle a ' + fmt.format(Math.round(months / 12)) + ' personas a tiempo completo solo para esto.';
       else if (months >= 1) equiv = 'Es como tener a una persona dedicada ' + fmt.format(Math.round(months * 10) / 10) + ' meses al año solo a esto.';
