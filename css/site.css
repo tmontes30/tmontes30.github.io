@@ -815,3 +815,12 @@ a.pain:hover { border-color: var(--accent); background: var(--card-2); transform
 .hv .hv-kpi b { font-size: clamp(1.4rem, 1.1rem + 1vw, 1.9rem); }
 .hv .hv-bars { width: 48%; height: 40px; }
 @media (max-width: 400px) { .hv-card { padding: 12px; } .hv-nodes span { font-size: 0.66rem; padding: 4px 5px; } }
+
+/* ===== Casos: problema / lo que hice / lo que ganas ===== */
+.case h3 { line-height: 1.15; }
+.c3 { display: grid; gap: 10px; }
+.c3 p { color: var(--muted); }
+.c3 b { color: var(--ink); }
+.gains { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 9px; }
+.gains li { display: flex; gap: 10px; align-items: flex-start; font-weight: 600; }
+.gains svg { width: 18px; height: 18px; color: var(--ok); flex-shrink: 0; margin-top: 3px; }
