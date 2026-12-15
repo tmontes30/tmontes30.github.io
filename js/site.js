@@ -163,8 +163,9 @@
     cur = (i + tabs.length) % tabs.length;
     tabs.forEach(function (t, j) { t.setAttribute('aria-selected', j === cur ? 'true' : 'false'); t.querySelector('.vprog').style.width = '0'; });
     var t = tabs[cur], v = t.dataset.v;
-    vid.poster = 'assets/videos/' + v + '.jpg';
-    vid.src = 'assets/videos/' + v + '.mp4';
+    var vv = (document.querySelector('script[src*="site.js"]').src.split('v=')[1] || '');
+    vid.poster = 'assets/videos/' + v + '.jpg?v=' + vv;
+    vid.src = 'assets/videos/' + v + '.mp4?v=' + vv;
     desc.textContent = t.dataset.desc;
     link.textContent = t.dataset.cta + (t.dataset.ext === '1' ? ' ↗' : ' →');
     link.href = t.dataset.href;
