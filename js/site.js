@@ -182,3 +182,18 @@
   tabs[0].setAttribute('aria-selected', 'true');
   watch(vid, function () { visible = true; if (!vid.src) select(cur, true); else { var pr = vid.play(); if (pr) pr.catch(function () {}); } }, function () { visible = false; vid.pause(); });
 })();
+
+// Casos: "¿Qué te está costando hoy?" — tocar un problema muestra su solución (también con #rutas, #alertas…)
+(function () {
+  var btns = Array.prototype.slice.call(document.querySelectorAll('.pbtn'));
+  if (!btns.length) return;
+  function show(k, scroll) {
+    var panel = document.getElementById(k);
+    if (!panel || !panel.classList.contains('panel-sol')) return;
+    btns.forEach(function (b) { b.setAttribute('aria-selected', b.dataset.k === k ? 'true' : 'false'); });
+    document.querySelectorAll('.panel-sol').forEach(function (p) { p.classList.toggle('on', p === panel); });
+    if (scroll && window.innerWidth < 1000) panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  btns.forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.k, true); history.replaceState(null, '', '#' + b.dataset.k); }); });
+  if (location.hash) show(location.hash.slice(1), false);
+})();
