@@ -868,3 +868,17 @@ a.pain:hover { border-color: var(--accent); background: var(--card-2); transform
 .ba-arrow { display: grid; place-items: center; font-size: 2rem; color: var(--accent); }
 @media (max-width: 900px) { .ba-hero { grid-template-columns: 1fr; } .ba-arrow { transform: rotate(90deg); } }
 .ih.center .side { text-align: left; }
+
+/* Casos: escena de finanzas automáticas */
+.fin-src { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.fin-src span { display: inline-flex; align-items: center; gap: 5px; font-size: 0.74rem; font-weight: 600; padding: 4px 9px; border-radius: 99px; border: 1px solid var(--border); background: var(--bg-alt); color: var(--muted); }
+.fin-src svg { width: 13px; height: 13px; color: var(--ok); }
+.fin-flow { background: var(--bg-alt); border: 1px solid var(--border); border-radius: 10px; padding: 11px 12px; }
+.fin-flow small { color: var(--faint); font-size: 0.74rem; }
+.hv-bars.fin-bars { width: 100%; height: 64px; gap: 8px; margin-top: 8px; }
+.fin-bars i.low { background: var(--bad); }
+.fin-alert { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-size: 0.82rem; font-weight: 600; color: var(--warn); }
+.fin-alert svg { width: 16px; height: 16px; flex: none; }
+.pick-grid { grid-template-columns: repeat(6, 1fr); }
+@media (max-width: 1200px) { .pick-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 1000px) { .pick-grid { grid-template-columns: repeat(2, 1fr); } }
