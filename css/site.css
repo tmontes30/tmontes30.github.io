@@ -882,3 +882,18 @@ a.pain:hover { border-color: var(--accent); background: var(--card-2); transform
 .pick-grid { grid-template-columns: repeat(6, 1fr); }
 @media (max-width: 1200px) { .pick-grid { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 1000px) { .pick-grid { grid-template-columns: repeat(2, 1fr); } }
+/* Casos en celular: botones compactos para que la solución se vea sin bajar tanto */
+@media (max-width: 700px) {
+  .op-hero h1 { font-size: 1.65rem; }
+  .pick-grid { gap: 8px; }
+  .pbtn { flex-direction: row; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px; font-size: .86rem; min-height: 60px; }
+  .pbtn .mini-ico { width: 32px; height: 32px; flex: none; }
+  .pbtn .mini-ico svg { width: 17px; height: 17px; }
+}
+/* Pestañas de videos en celular: las dos caben, sin scroll lateral */
+@media (max-width: 600px) {
+  .vtabs { display: grid; grid-template-columns: 1fr 1fr; overflow: visible; }
+  .vtab { flex-shrink: 1; min-width: 0; justify-content: center; padding: 9px 8px; font-size: .86rem; gap: 7px; }
+  .vtab small { display: none; }
+  .vtab img { width: 22px; height: 22px; }
+}
