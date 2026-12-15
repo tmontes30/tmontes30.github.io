@@ -761,3 +761,26 @@ a.pain:hover { border-color: var(--accent); background: var(--card-2); transform
 .case-nav a:hover { color: var(--ink); border-color: var(--accent); }
 .psr div.res p { color: var(--ink); font-weight: 600; }
 @media (max-width: 880px) { .vps { grid-template-columns: 1fr; } }
+
+/* ===== Hero del inicio: la propuesta de valor en 3 tarjetas animadas ===== */
+.hv { display: grid; gap: 12px; }
+.hv-card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); padding: 16px 18px; display: grid; gap: 6px; }
+.hv-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 4px; }
+.hv-chip { display: inline-flex; align-items: center; gap: 6px; font-size: 0.76rem; font-weight: 700; padding: 4px 10px; border-radius: 99px; color: var(--accent); background: var(--accent-soft); }
+.hv-chip svg { width: 14px; height: 14px; }
+.hv-chip.warn { color: var(--warn); background: rgba(251, 191, 36, 0.12); }
+.hv-chip.ok { color: var(--ok); background: rgba(74, 222, 128, 0.12); }
+.hv-time { font-size: 0.76rem; color: var(--faint); }
+.hv-kpi { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; }
+.hv-kpi small, .hv-card small { display: block; color: var(--muted); font-size: 0.82rem; }
+.hv-kpi b { font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); letter-spacing: -0.03em; }
+.hv-bars { display: flex; gap: 5px; align-items: flex-end; height: 48px; width: 42%; }
+.hv-bars i { flex: 1; border-radius: 4px 4px 1px 1px; background: var(--accent); height: var(--h); }
+.scene .hv-bars i[data-at] { opacity: 1; transform: scaleY(0.12); transform-origin: bottom; transition: transform .7s ease; }
+.scene .hv-bars i[data-at].on { transform: scaleY(1); }
+.hv-alert { border-color: rgba(251, 191, 36, 0.4); }
+.hv-alert b, .hv-auto b { font-size: 1rem; }
+.hv-auto { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.hv-done { display: inline-flex; align-items: center; gap: 6px; font-size: 0.8rem; font-weight: 700; color: var(--ok); white-space: nowrap; }
+.hv-done svg { width: 16px; height: 16px; }
+@media (prefers-reduced-motion: reduce) { .scene .hv-bars i[data-at] { transform: scaleY(1) !important; } }
