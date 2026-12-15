@@ -143,3 +143,42 @@
     updateSim();
   }
 })();
+
+// Promo videos: product-page videos play while visible; the home player cycles through tabs
+(function () {
+  var io = 'IntersectionObserver' in window;
+  function watch(el, onIn, onOut) {
+    if (!io) { onIn(); return; }
+    new IntersectionObserver(function (es) { es.forEach(function (e) { e.isIntersecting ? onIn() : onOut(); }); }, { threshold: 0.25 }).observe(el);
+  }
+  document.querySelectorAll('video.autovid').forEach(function (v) {
+    watch(v, function () { if (!v.src) v.src = v.dataset.src; var pr = v.play(); if (pr) pr.catch(function () {}); }, function () { v.pause(); });
+  });
+  var vid = document.getElementById('vplay');
+  if (!vid) return;
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.vtab'));
+  var desc = document.getElementById('vdesc'), link = document.getElementById('vlink');
+  var cur = 0, visible = false;
+  function select(i, play) {
+    cur = (i + tabs.length) % tabs.length;
+    tabs.forEach(function (t, j) { t.setAttribute('aria-selected', j === cur ? 'true' : 'false'); t.querySelector('.vprog').style.width = '0'; });
+    var t = tabs[cur], v = t.dataset.v;
+    vid.poster = 'assets/videos/' + v + '.jpg';
+    vid.src = 'assets/videos/' + v + '.mp4';
+    desc.textContent = t.dataset.desc;
+    link.textContent = t.dataset.cta + (t.dataset.ext === '1' ? ' ↗' : ' →');
+    link.href = t.dataset.href;
+    if (t.dataset.ext === '1') { link.target = '_blank'; link.rel = 'noopener'; } else { link.removeAttribute('target'); link.removeAttribute('rel'); }
+    if (play) { var pr = vid.play(); if (pr) pr.catch(function () {}); }
+  }
+  tabs.forEach(function (t, j) {
+    t.addEventListener('click', function () { select(j, true); t.scrollIntoView({ block: 'nearest', inline: 'nearest' }); });
+  });
+  vid.addEventListener('timeupdate', function () {
+    if (vid.duration) tabs[cur].querySelector('.vprog').style.width = (vid.currentTime / vid.duration * 100) + '%';
+  });
+  vid.addEventListener('ended', function () { select(cur + 1, visible); });
+  desc.textContent = tabs[0].dataset.desc;
+  tabs[0].setAttribute('aria-selected', 'true');
+  watch(vid, function () { visible = true; if (!vid.src) select(cur, true); else { var pr = vid.play(); if (pr) pr.catch(function () {}); } }, function () { visible = false; vid.pause(); });
+})();
