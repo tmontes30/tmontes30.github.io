@@ -897,3 +897,23 @@ a.pain:hover { border-color: var(--accent); background: var(--card-2); transform
   .vtab small { display: none; }
   .vtab img { width: 22px; height: 22px; }
 }
+/* Casos en celular: nada puede empujar el cuadro hacia afuera (la tabla de robots lo hacía) */
+.panel-sol > * { min-width: 0; }
+@media (max-width: 1000px) { .panel-sol.on { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 520px) {
+  .tbl { font-size: .74rem; }
+  .tbl th, .tbl td { padding: 7px 4px; }
+  .tbl th { font-size: .62rem; letter-spacing: .02em; }
+  .tbl .tag { font-size: .64rem; padding: 2px 6px; white-space: normal; display: inline-block; line-height: 1.2; }
+}
+/* Video: botón de play cuando el teléfono no deja reproducir solo (ahorro de batería) */
+.vframe { position: relative; }
+.vplay-btn { position: absolute; inset: 0; margin: auto; width: 64px; height: 64px; border-radius: 50%; border: 0; background: rgba(139,109,255,.92); color: #fff; display: none; place-items: center; cursor: pointer; box-shadow: 0 8px 30px rgba(0,0,0,.4); }
+.vplay-btn svg { width: 26px; height: 26px; margin-left: 4px; }
+.vframe.needs-tap .vplay-btn { display: grid; }
+@media (max-width: 420px) {
+  .tbl th { white-space: normal; word-break: break-word; font-size: .58rem; }
+  .tbl th, .tbl td { padding-left: 3px; padding-right: 3px; }
+  .tbl td:first-child { font-size: .7rem; }
+}
+@media (max-width: 420px) { .panel-sol { padding: 16px 12px; } .panel-sol .panel { padding: 14px 12px; } }

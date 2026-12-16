@@ -149,10 +149,30 @@
   var io = 'IntersectionObserver' in window;
   function watch(el, onIn, onOut) {
     if (!io) { onIn(); return; }
-    new IntersectionObserver(function (es) { es.forEach(function (e) { e.isIntersecting ? onIn() : onOut(); }); }, { threshold: 0.25 }).observe(el);
+    new IntersectionObserver(function (es) { es.forEach(function (e) { e.isIntersecting ? onIn() : onOut(); }); }, { threshold: 0.2 }).observe(el);
   }
+  // Reproducir sin sonido y en línea (iPhone/Android). Si el teléfono lo bloquea (p. ej. ahorro de batería),
+  // se muestra un botón de play y se reintenta con el primer toque en la página.
+  var inView = [];
+  function tryPlay(v) {
+    v.muted = true; v.defaultMuted = true; v.playsInline = true;
+    var f = v.closest('.vframe'), pr = v.play();
+    if (pr && pr.then) pr.then(function () { if (f) f.classList.remove('needs-tap'); }).catch(function () { if (f) f.classList.add('needs-tap'); });
+  }
+  document.querySelectorAll('.vframe video').forEach(function (v) {
+    v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.setAttribute('webkit-playsinline', '');
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'vplay-btn'; b.setAttribute('aria-label', 'Reproducir video');
+    b.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>';
+    b.addEventListener('click', function () { if (!v.src && v.dataset.src) v.src = v.dataset.src; tryPlay(v); });
+    v.parentNode.appendChild(b);
+    v.addEventListener('playing', function () { var f = v.closest('.vframe'); if (f) f.classList.remove('needs-tap'); });
+  });
+  function unlock() { inView.forEach(function (v) { if (v.paused) tryPlay(v); }); }
+  ['touchend', 'click'].forEach(function (ev) { window.addEventListener(ev, unlock, { passive: true }); });
+  function track(v, on) { var i = inView.indexOf(v); if (on && i < 0) inView.push(v); if (!on && i >= 0) inView.splice(i, 1); }
   document.querySelectorAll('video.autovid').forEach(function (v) {
-    watch(v, function () { if (!v.src) v.src = v.dataset.src; var pr = v.play(); if (pr) pr.catch(function () {}); }, function () { v.pause(); });
+    watch(v, function () { track(v, true); if (!v.src) v.src = v.dataset.src; tryPlay(v); }, function () { track(v, false); v.pause(); });
   });
   var vid = document.getElementById('vplay');
   if (!vid) return;
@@ -170,7 +190,7 @@
     link.textContent = t.dataset.cta + (t.dataset.ext === '1' ? ' ↗' : ' →');
     link.href = t.dataset.href;
     if (t.dataset.ext === '1') { link.target = '_blank'; link.rel = 'noopener'; } else { link.removeAttribute('target'); link.removeAttribute('rel'); }
-    if (play) { var pr = vid.play(); if (pr) pr.catch(function () {}); }
+    if (play) tryPlay(vid);
   }
   tabs.forEach(function (t, j) {
     t.addEventListener('click', function () { select(j, true); t.scrollIntoView({ block: 'nearest', inline: 'nearest' }); });
@@ -181,7 +201,7 @@
   vid.addEventListener('ended', function () { select(cur + 1, visible); });
   desc.textContent = tabs[0].dataset.desc;
   tabs[0].setAttribute('aria-selected', 'true');
-  watch(vid, function () { visible = true; if (!vid.src) select(cur, true); else { var pr = vid.play(); if (pr) pr.catch(function () {}); } }, function () { visible = false; vid.pause(); });
+  watch(vid, function () { visible = true; track(vid, true); if (!vid.src) select(cur, true); else tryPlay(vid); }, function () { visible = false; track(vid, false); vid.pause(); });
 })();
 
 // Casos: "¿Qué te está costando hoy?" — tocar un problema muestra su solución (también con #rutas, #alertas…)
